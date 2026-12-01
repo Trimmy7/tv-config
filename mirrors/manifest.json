@@ -1,0 +1,55 @@
+{
+  "updated_at_utc": "2026-12-01T14:30:22Z",
+  "mirrors": [
+    {
+      "name": "🍚 饭太硬线路",
+      "mirror_file": "fty.txt",
+      "fixed_url": "https://ghfast.top/https://raw.githubusercontent.com/Trimmy7/tv-config/main/mirrors/fty.txt",
+      "source_url": "http://www.饭太硬.net/tv",
+      "status": "UPDATED",
+      "detail": "Base64 sites~52",
+      "bytes": 18415,
+      "updated_at_utc": "2026-12-01T14:30:16Z"
+    },
+    {
+      "name": "🐱 肥猫线路",
+      "mirror_file": "feimao.txt",
+      "fixed_url": "https://ghfast.top/https://raw.githubusercontent.com/Trimmy7/tv-config/main/mirrors/feimao.txt",
+      "source_url": "http://肥猫.net/",
+      "status": "UPDATED",
+      "detail": "AES-CBC sites~41",
+      "bytes": 25340,
+      "updated_at_utc": "2026-12-01T14:30:20Z"
+    },
+    {
+      "name": "🐮 王二小放牛娃",
+      "mirror_file": "wex.json",
+      "fixed_url": "https://ghfast.top/https://raw.githubusercontent.com/Trimmy7/tv-config/main/mirrors/wex.json",
+      "source_url": "http://tvbox.王二小放牛娃.top",
+      "status": "UPDATED",
+      "detail": "JSON sites~95",
+      "bytes": 33087,
+      "updated_at_utc": "2026-12-01T14:30:16Z"
+    },
+    {
+      "name": "🐟 摸鱼儿线路",
+      "mirror_file": "fish.json",
+      "fixed_url": "https://ghfast.top/https://raw.githubusercontent.com/Trimmy7/tv-config/main/mirrors/fish.json",
+      "source_url": "https://6800.kstore.vip/fish.json",
+      "status": "UPDATED",
+      "detail": "JSON sites~104",
+      "bytes": 34922,
+      "updated_at_utc": "2026-12-01T14:30:17Z"
+    },
+    {
+      "name": "🍃 南风线路",
+      "mirror_file": "nanfeng.txt",
+      "fixed_url": "https://ghfast.top/https://raw.githubusercontent.com/Trimmy7/tv-config/main/mirrors/nanfeng.txt",
+      "source_url": "https://ghfast.top/https://raw.githubusercontent.com/yoursmile66/TVBox/main/XC.json",
+      "status": "UPDATED",
+      "detail": "AES-CBC sites~96",
+      "bytes": 69865,
+      "updated_at_utc": "2026-12-01T14:30:18Z"
+    }
+  ]
+}

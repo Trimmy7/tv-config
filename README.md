@@ -5,19 +5,29 @@
 - **GitHub 仓库**：[Trimmy7/tv-config](https://github.com/Trimmy7/tv-config)
 - **底层特性**：
   - 核心采用标准苹果 CMS（MacCMS v10 JSON API，Type: 1），无 Java `.jar` 依赖，无网盘扫码限制，全平台秒播。
-  - **⚡ GitHub Actions 自动化运维**：每日北京时间凌晨 04:00 并发测活 21+ 候选采集源、巡检多仓线路可用性（`warehouse.json`），并刷新直播源（`live.txt`、`live_plus.txt` 及对应 M3U）。
+  - **⚡ GitHub Actions 自动化运维**：每 6 小时自动并发测活 21+ 候选采集源、从活跃上游自动发现并同步多仓静态镜像（`mirrors/` + `warehouse.json`），同时刷新直播源（`live.txt`、`live_plus.txt` 及对应 M3U）。
 
 ---
 
 ## 🌟 推荐首选：多仓聚合入口（TVBox / OK 影视 / 影视仓）
 
-在电视端只填入这一个多仓链接，即可同时拥有 **自建每日优选秒播源 + 饭太硬 + 肥猫 + 王二小放牛娃 + 摸鱼儿 + PG/OK综合 + 潇洒 + 南风 + 香雅情**，随时自由切换：
+在电视端只填入这一个多仓链接，即可同时拥有 **自建每日优选秒播源 + 饭太硬 + 肥猫 + 王二小放牛娃 + 摸鱼儿 + PG/OK综合 + 潇洒 + 南风 + 香雅情**，且易换域名的线路已固定镜像到本仓库 `mirrors/` 目录，客户端永久无需更换链接：
 
 | 入口类型 | 🚀 国内高速镜像直链（推荐填入电视） | 🌐 GitHub 原始直连直链 |
 | :--- | :--- | :--- |
 | **全网多仓聚合入口** (`warehouse.json`) | `https://ghfast.top/https://raw.githubusercontent.com/Trimmy7/tv-config/main/warehouse.json` | `https://raw.githubusercontent.com/Trimmy7/tv-config/main/warehouse.json` |
 
 *(备用 jsDelivr 直链：`https://cdn.jsdelivr.net/gh/Trimmy7/tv-config@main/warehouse.json`)*
+
+### 固定单仓镜像直链（每 6 小时自动发现新域名并同步，客户端永久固定）
+
+| 仓库名称 | 永久固定镜像直链 (`ghfast.top`) |
+| :--- | :--- |
+| 🍚 饭太硬线路 | `https://ghfast.top/https://raw.githubusercontent.com/Trimmy7/tv-config/main/mirrors/fty.txt` |
+| 🐱 肥猫线路 | `https://ghfast.top/https://raw.githubusercontent.com/Trimmy7/tv-config/main/mirrors/feimao.txt` |
+| 🐮 王二小放牛娃 | `https://ghfast.top/https://raw.githubusercontent.com/Trimmy7/tv-config/main/mirrors/wex.json` |
+| 🐟 摸鱼儿线路 | `https://ghfast.top/https://raw.githubusercontent.com/Trimmy7/tv-config/main/mirrors/fish.json` |
+| 🍃 南风线路 | `https://ghfast.top/https://raw.githubusercontent.com/Trimmy7/tv-config/main/mirrors/nanfeng.txt` |
 
 ---
 

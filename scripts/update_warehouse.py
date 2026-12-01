@@ -2,14 +2,15 @@
 # -*- coding: utf-8 -*-
 
 """
-TVBox / 影视仓 / FongMi 影视 多仓入口自动巡检与故障切换脚本 (update_warehouse.py)
+TVBox / 影视仓 / FongMi 影视 多仓入口自动巡检、动态上游发现与永久固定镜像脚本 (update_warehouse.py)
 特性：
 1. 保留自建每日自动优选秒播源 (vod.json) 在首位（及 jsDelivr/GitHub 直连备用）；
-2. 并发测活主流公开单仓（饭太硬、肥猫、王二小、摸鱼儿、PG/OK综合、潇洒、南风、香雅情），
-   支持明文 JSON、base64(**)、以及 TVBox AES-128-CBC 十六进制加密载荷校验；
-3. 自动剔除 404 或 HTML 引流劫持页，并按镜像优先级自动故障切换；
-4. CI 容错保护：若某仓库因海外 GitHub Actions 网络超时/风控无法连通（而非明确死链/劫持），
-   保留当前 warehouse.json 中已有可用链接或主选链接，避免在海外 CI 环境误删国内线路。
+2. 对容易更换域名的 5 个公用仓（饭太硬、肥猫、王二小、摸鱼儿、南风），除了内置主备域名外，
+   每日自动从活跃 GitHub 聚合仓库抓取最新候选域名作为故障发现池，校验通过后原样镜像至
+   mirrors/<file>，使客户端（Quest 3 / 电视）永远只需固定引用你的 GitHub 链接；
+3. 对本身托管在 GitHub 且含大量 ./ 相对路径的 3 个仓（PG/OK综合、潇洒、香雅情），保持其 GitHub 固定路径并做镜像加速测活；
+4. 严格校验明文 JSON / Base64(**) / AES-128-CBC 十六进制载荷（拦截 404 与 HTML 引流页），
+   并在网络瞬断时通过本地已有镜像熔断保护，避免误删。
 """
 
 import base64
@@ -20,13 +21,35 @@ import subprocess
 import urllib.parse
 import urllib.request
 from concurrent.futures import ThreadPoolExecutor
+from datetime import datetime, timezone
 from pathlib import Path
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
 WAREHOUSE_FILE = REPO_ROOT / "warehouse.json"
+MIRRORS_DIR = REPO_ROOT / "mirrors"
+MANIFEST_FILE = MIRRORS_DIR / "manifest.json"
 TIMEOUT_SEC = 8.0
 
-# 候选多仓池：每组按优先级排列，always_keep=True 表示自建源始终保留
+GHFAST_PREFIX = "https://ghfast.top/https://raw.githubusercontent.com/Trimmy7/tv-config/main/mirrors/"
+
+DISCOVERY_FEEDS = [
+    ("noimank", "json", "https://raw.githubusercontent.com/noimank/tvbox/main/tvboxmuti.json"),
+    ("qingning", "md", "https://raw.githubusercontent.com/Zhou-Li-Bin/Tvbox-QingNing/main/README.md"),
+]
+
+# 已知失效/引流/非配置链接黑名单
+BLOCKED_URL_SUBSTRINGS = (
+    "肥猫.live",
+    "xn--z7x900a.live",
+    "yhqapp.com",
+    "github.com/",  # 防止误抓仓库主页/issues，真正配置是 raw.githubusercontent.com
+    "greasyfork.org",
+    "profile-counter",
+    "typing-svg",
+    "shields.io",
+)
+
+# 候选多仓池
 CANDIDATE_WAREHOUSES = [
     {
         "name": "⚡ 自建秒播源 (每日自动优选)",
@@ -37,6 +60,8 @@ CANDIDATE_WAREHOUSES = [
     },
     {
         "name": "🍚 饭太硬线路",
+        "mirror_file": "fty.txt",
+        "discovery_keywords": ["饭太硬", "fty"],
         "endpoints": [
             "http://www.饭太硬.net/tv",
             "http://fty.888484.xyz/tv",
@@ -46,6 +71,8 @@ CANDIDATE_WAREHOUSES = [
     },
     {
         "name": "🐱 肥猫线路",
+        "mirror_file": "feimao.txt",
+        "discovery_keywords": ["肥猫", "fatcat"],
         "endpoints": [
             "http://肥猫.net/",
             "http://肥猫.net/tv",
@@ -55,6 +82,8 @@ CANDIDATE_WAREHOUSES = [
     },
     {
         "name": "🐮 王二小放牛娃",
+        "mirror_file": "wex.json",
+        "discovery_keywords": ["王二小", "wex", "放牛娃"],
         "endpoints": [
             "http://tvbox.王二小放牛娃.top",
             "https://9280.kstore.vip/newwex.json",
@@ -64,6 +93,8 @@ CANDIDATE_WAREHOUSES = [
     },
     {
         "name": "🐟 摸鱼儿线路",
+        "mirror_file": "fish.json",
+        "discovery_keywords": ["摸鱼", "fish"],
         "endpoints": [
             "https://6800.kstore.vip/fish.json",
             "http://fish.y456y.com",
@@ -90,6 +121,8 @@ CANDIDATE_WAREHOUSES = [
     },
     {
         "name": "🍃 南风线路",
+        "mirror_file": "nanfeng.txt",
+        "discovery_keywords": ["南风", "yoursmile"],
         "endpoints": [
             "https://ghfast.top/https://raw.githubusercontent.com/yoursmile66/TVBox/main/XC.json",
             "https://cdn.jsdelivr.net/gh/yoursmile66/TVBox@main/XC.json",
@@ -125,7 +158,9 @@ CANDIDATE_WAREHOUSES = [
 
 def to_ascii_url(url: str) -> str:
     """将含中文域名的 URL 转为 IDNA ASCII + 路径百分号编码，便于标准 HTTP 库请求。"""
-    p = urllib.parse.urlsplit(url)
+    p = urllib.parse.urlsplit(url.strip())
+    if not p.hostname:
+        raise ValueError(f"Invalid URL: {url}")
     host = p.hostname.encode("idna").decode("ascii")
     netloc = f"{host}:{p.port}" if p.port else host
     path = urllib.parse.quote(p.path, safe="/:@!$&'()*+,;=-._~")
@@ -171,10 +206,10 @@ def _try_decrypt_aes_hex(raw_hex: str) -> str | None:
     return None
 
 
-def validate_url(url: str) -> tuple[str, str]:
+def validate_url(url: str) -> tuple[str, str, bytes]:
     """
     校验单个仓库链接状态。
-    返回 (status, detail):
+    返回 (status, detail, raw_bytes):
       - VALID: 确认返回有效 TVBox 配置
       - HIJACK_OR_DEAD: 返回 HTML 引流页、404/410 或非 TVBox 无效响应
       - NET_ERROR: 超时、断连、TLS EOF 或 DNS 异常（可能是海外 CI 地域阻断）
@@ -190,25 +225,25 @@ def validate_url(url: str) -> tuple[str, str]:
         )
         with urllib.request.urlopen(req, timeout=TIMEOUT_SEC, context=ctx) as resp:
             if resp.status in (404, 410):
-                return "HIJACK_OR_DEAD", f"HTTP {resp.status}"
+                return "HIJACK_OR_DEAD", f"HTTP {resp.status}", b""
             if resp.status != 200:
-                return "NET_ERROR", f"HTTP {resp.status}"
-            body = resp.read(2_000_000)
+                return "NET_ERROR", f"HTTP {resp.status}", b""
+            body = resp.read(2_500_000)
     except urllib.error.HTTPError as e:
         if e.code in (404, 410):
-            return "HIJACK_OR_DEAD", f"HTTP {e.code}"
-        return "NET_ERROR", f"HTTP {e.code}"
+            return "HIJACK_OR_DEAD", f"HTTP {e.code}", b""
+        return "NET_ERROR", f"HTTP {e.code}", b""
     except Exception as e:
-        return "NET_ERROR", str(e)[:80]
+        return "NET_ERROR", str(e)[:80], b""
 
     txt = body.decode("utf-8", errors="ignore").strip()
     if txt.lstrip().startswith("<") or "<html" in txt[:400].lower() or "<!doctype" in txt[:200].lower():
-        return "HIJACK_OR_DEAD", "HTML page returned"
+        return "HIJACK_OR_DEAD", "HTML page returned", b""
 
     # 1. 明文 JSON
     ok, cnt = _is_valid_tvbox_text(txt)
     if ok:
-        return "VALID", f"JSON sites~{cnt}"
+        return "VALID", f"JSON sites~{cnt}", body
 
     # 2. Base64 (前缀带 **)
     if b"**" in body:
@@ -217,7 +252,7 @@ def validate_url(url: str) -> tuple[str, str]:
             dec = base64.b64decode(body[idx + 2 :].strip()).decode("utf-8", errors="ignore")
             ok_b64, cnt_b64 = _is_valid_tvbox_text(dec)
             if ok_b64:
-                return "VALID", f"Base64 sites~{cnt_b64}"
+                return "VALID", f"Base64 sites~{cnt_b64}", body
         except Exception:
             pass
 
@@ -226,9 +261,76 @@ def validate_url(url: str) -> tuple[str, str]:
     if dec_aes:
         ok_aes, cnt_aes = _is_valid_tvbox_text(dec_aes)
         if ok_aes:
-            return "VALID", f"AES-CBC sites~{cnt_aes}"
+            return "VALID", f"AES-CBC sites~{cnt_aes}", body
 
-    return "HIJACK_OR_DEAD", f"Unrecognized payload ({len(body)} bytes)"
+    return "HIJACK_OR_DEAD", f"Unrecognized payload ({len(body)} bytes)", b""
+
+
+def _is_blocked_url(url: str) -> bool:
+    u_low = url.lower()
+    if not u_low.startswith(("http://", "https://")):
+        return True
+    if any(bad in u_low for bad in BLOCKED_URL_SUBSTRINGS):
+        return True
+    if u_low.endswith((".png", ".jpg", ".jpeg", ".gif", ".svg", ".apk", ".zip")):
+        return True
+    return False
+
+
+def fetch_discovery_pairs() -> list[tuple[str, str]]:
+    """从 GitHub 活跃聚合仓库抓取 (标签上下文, URL) 对，用于动态发现新域名。"""
+    ctx = ssl.create_default_context()
+    ctx.check_hostname = False
+    ctx.verify_mode = ssl.CERT_NONE
+    pairs: list[tuple[str, str]] = []
+
+    for feed_name, kind, feed_url in DISCOVERY_FEEDS:
+        try:
+            req = urllib.request.Request(feed_url, headers={"User-Agent": "Mozilla/5.0"})
+            with urllib.request.urlopen(req, timeout=TIMEOUT_SEC, context=ctx) as resp:
+                if resp.status != 200:
+                    continue
+                content = resp.read(1_000_000).decode("utf-8", errors="ignore")
+            if kind == "json":
+                data = json.loads(content)
+                for item in data.get("urls", []):
+                    if isinstance(item, dict) and item.get("url"):
+                        pairs.append((str(item.get("name", "")), str(item["url"]).strip()))
+            elif kind == "md":
+                lines = content.splitlines()
+                prev_label = ""
+                for line in lines:
+                    s = line.strip()
+                    urls_in_line = re.findall(r'https?://[^\s<>"\'\)\]`]+', s)
+                    if urls_in_line:
+                        ctx_label = f"{prev_label} {s}"
+                        for u in urls_in_line:
+                            pairs.append((ctx_label, u.rstrip(".,;")))
+                    if s and not s.startswith(("http://", "https://", "<img")):
+                        prev_label = s
+            print(f"🔎 上游发现源 [{feed_name}] 加载完成")
+        except Exception as e:
+            print(f"⚠️ 上游发现源 [{feed_name}] 加载失败（忽略）: {e}")
+
+    return pairs
+
+
+def discover_extra_endpoints(entry: dict, pairs: list[tuple[str, str]]) -> list[str]:
+    """按关键字从发现池筛选该仓库的额外候选 URL，去重后追加到主备之后。"""
+    keywords = [kw.lower() for kw in entry.get("discovery_keywords", [])]
+    if not keywords:
+        return list(entry["endpoints"])
+
+    seen = set(entry["endpoints"])
+    result = list(entry["endpoints"])
+    for label, url in pairs:
+        if url in seen or _is_blocked_url(url):
+            continue
+        combo = f"{label} {url}".lower()
+        if any(kw in combo for kw in keywords):
+            seen.add(url)
+            result.append(url)
+    return result
 
 
 def load_existing_map() -> dict[str, str]:
@@ -246,65 +348,126 @@ def load_existing_map() -> dict[str, str]:
         return {}
 
 
-def resolve_warehouse_entry(entry: dict, existing_map: dict[str, str]) -> dict | None:
-    """按镜像优先级测活单个仓库配置，并执行故障切换或 CI 容错保护。"""
+def write_bytes_atomic(target: Path, data: bytes):
+    target.parent.mkdir(parents=True, exist_ok=True)
+    tmp = target.with_suffix(target.suffix + ".tmp")
+    tmp.write_bytes(data)
+    tmp.replace(target)
+
+
+def resolve_warehouse_entry(
+    entry: dict, existing_map: dict[str, str], discovery_pairs: list[tuple[str, str]]
+) -> tuple[dict | None, dict | None]:
+    """测活并更新静态镜像或筛选直连仓库。返回 (warehouse_item, manifest_item)。"""
     name = entry["name"]
-    endpoints = entry["endpoints"]
+    mirror_file = entry.get("mirror_file")
+    candidates = discover_extra_endpoints(entry, discovery_pairs)
 
     if entry.get("always_keep"):
-        chosen = endpoints[0]
-        status, detail = validate_url(chosen)
+        chosen = candidates[0]
+        status, detail, _ = validate_url(chosen)
         print(f"📌 [{name}] 自建源保留 -> {chosen} ({status}: {detail})")
-        return {"name": name, "url": chosen}
+        return {"name": name, "url": chosen}, None
 
     statuses = []
-    for url in endpoints:
-        status, detail = validate_url(url)
+    for url in candidates:
+        status, detail, raw_bytes = validate_url(url)
         statuses.append((url, status, detail))
         if status == "VALID":
-            print(f"✅ [{name}] 命中可用源 -> {url} ({detail})")
-            return {"name": name, "url": url}
+            if mirror_file:
+                mirror_path = MIRRORS_DIR / mirror_file
+                write_bytes_atomic(mirror_path, raw_bytes)
+                fixed_url = f"{GHFAST_PREFIX}{mirror_file}"
+                print(f"✅ [{name}] 上游 {url} ({detail}) -> 已同步固定镜像 mirrors/{mirror_file}")
+                manifest = {
+                    "name": name,
+                    "mirror_file": mirror_file,
+                    "fixed_url": fixed_url,
+                    "source_url": url,
+                    "status": "UPDATED",
+                    "detail": detail,
+                    "bytes": len(raw_bytes),
+                    "updated_at_utc": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+                }
+                return {"name": name, "url": fixed_url}, manifest
+            else:
+                print(f"✅ [{name}] 命中可用源 -> {url} ({detail})")
+                return {"name": name, "url": url}, None
 
-    # 所有镜像均未通过 VALID
+    # 未命中 VALID
     has_net_error = any(st == "NET_ERROR" for _, st, _ in statuses)
-    summary = "; ".join(f"{u} => {st}({dt})" for u, st, dt in statuses)
+    summary = "; ".join(f"{u} => {st}({dt})" for u, st, dt in statuses[:5])
+
+    if mirror_file:
+        mirror_path = MIRRORS_DIR / mirror_file
+        fixed_url = f"{GHFAST_PREFIX}{mirror_file}"
+        if mirror_path.exists() and mirror_path.stat().st_size > 0:
+            print(f"⚠️ [{name}] [MIRROR-KEEP] 本轮上游未命中，保留已有镜像 mirrors/{mirror_file} | {summary}")
+            manifest = {
+                "name": name,
+                "mirror_file": mirror_file,
+                "fixed_url": fixed_url,
+                "source_url": None,
+                "status": "KEPT_EXISTING",
+                "detail": summary[:200],
+                "bytes": mirror_path.stat().st_size,
+                "updated_at_utc": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+            }
+            return {"name": name, "url": fixed_url}, manifest
 
     if not has_net_error:
-        print(f"💀 [{name}] 全部镜像确认为死链或劫持页，已剔除！详情: {summary}")
-        return None
+        print(f"💀 [{name}] 全部候选确认为死链或劫持页，已剔除！详情: {summary}")
+        return None, None
 
-    # 存在网络错误（如海外 CI 连国内站超时）：优先沿用现有非死链配置，否则用主镜像
     dead_urls = {u for u, st, _ in statuses if st == "HIJACK_OR_DEAD"}
     prev_url = existing_map.get(name)
-    if prev_url and prev_url in endpoints and prev_url not in dead_urls:
+    if prev_url and prev_url in candidates and prev_url not in dead_urls:
         fallback = prev_url
     else:
         non_dead = [u for u, st, _ in statuses if st != "HIJACK_OR_DEAD"]
-        fallback = non_dead[0] if non_dead else endpoints[0]
+        fallback = non_dead[0] if non_dead else candidates[0]
 
     print(f"⚠️ [{name}] [CI-FALLBACK] 全镜像网络异常，暂保留: {fallback} | 详情: {summary}")
-    return {"name": name, "url": fallback}
+    return {"name": name, "url": fallback}, None
 
 
 def main():
-    print(f"🚀 开始巡检多仓聚合配置 ({len(CANDIDATE_WAREHOUSES)} 个仓库)...")
+    print(f"🚀 开始巡检多仓聚合配置与静态镜像 ({len(CANDIDATE_WAREHOUSES)} 个仓库)...")
+    MIRRORS_DIR.mkdir(parents=True, exist_ok=True)
     existing_map = load_existing_map()
+    discovery_pairs = fetch_discovery_pairs()
 
     with ThreadPoolExecutor(max_workers=6) as executor:
-        resolved = list(
-            executor.map(lambda e: resolve_warehouse_entry(e, existing_map), CANDIDATE_WAREHOUSES)
+        results = list(
+            executor.map(
+                lambda e: resolve_warehouse_entry(e, existing_map, discovery_pairs),
+                CANDIDATE_WAREHOUSES,
+            )
         )
 
-    final_urls = [item for item in resolved if item is not None]
+    final_urls = [item for item, _ in results if item is not None]
+    manifests = [m for _, m in results if m is not None]
+
     if not final_urls:
         raise RuntimeError("所有多仓候选均失效，放弃覆写 warehouse.json")
 
-    payload = {"urls": final_urls}
     WAREHOUSE_FILE.write_text(
-        json.dumps(payload, ensure_ascii=False, indent=2) + "\n",
+        json.dumps({"urls": final_urls}, ensure_ascii=False, indent=2) + "\n",
         encoding="utf-8",
     )
-    print(f"💾 成功更新 {WAREHOUSE_FILE.name}，共 {len(final_urls)} 条仓库线路。")
+    MANIFEST_FILE.write_text(
+        json.dumps(
+            {
+                "updated_at_utc": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+                "mirrors": manifests,
+            },
+            ensure_ascii=False,
+            indent=2,
+        )
+        + "\n",
+        encoding="utf-8",
+    )
+    print(f"💾 成功更新 {WAREHOUSE_FILE.name}（{len(final_urls)} 条）及 {len(manifests)} 个静态镜像。")
 
 
 if __name__ == "__main__":
