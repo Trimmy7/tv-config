@@ -26,6 +26,16 @@ from urllib.parse import urlparse
 REPO_ROOT = Path(__file__).resolve().parent.parent
 BASE_FILE = REPO_ROOT / "live_base.txt"
 OUTPUT_FILE = REPO_ROOT / "live.txt"
+LIVE_PLUS_FILE = REPO_ROOT / "live_plus.txt"
+LIVE_M3U_FILE = REPO_ROOT / "live.m3u"
+LIVE_PLUS_M3U_FILE = REPO_ROOT / "live_plus.m3u"
+
+DOMESTIC_LIVE_PLUS_CATEGORIES = {
+    "央视频道",
+    "卫视频道",
+    "中文数字/少儿/地方",
+    "港澳台",
+}
 
 UPSTREAM_SOURCES = [
     "https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/result.txt",
@@ -351,6 +361,69 @@ def export_to_file(categories: list, base_data: OrderedDict, output_path: Path):
     print(f"💾 成功生成生产级 live.txt ({output_path.name}): 共 {total_channels} 个频道，{total_lines} 行")
 
 
+def refresh_live_plus(upstream_streams: dict):
+    """为 live_plus.txt 中的国内及港澳台分类前置注入最新测活 IPv4 热流，海外精选频道保持原样不动。"""
+    if not LIVE_PLUS_FILE.exists() or not upstream_streams:
+        return
+
+    plus_cats, plus_data = parse_base_file(LIVE_PLUS_FILE)
+    merged_count = 0
+    injected_count = 0
+
+    for cat in plus_cats:
+        if cat not in DOMESTIC_LIVE_PLUS_CATEGORIES:
+            continue
+        for norm_name, ch_info in plus_data.get(cat, {}).items():
+            if norm_name not in upstream_streams:
+                continue
+            existing_cleans = [u.split("$")[0].strip() for u in ch_info["urls"]]
+            fresh = [
+                hu for hu in upstream_streams[norm_name]
+                if hu.split("$")[0].strip() not in existing_cleans
+            ]
+            if fresh:
+                ch_info["urls"] = (fresh + ch_info["urls"])[:MAX_URLS_PER_CHANNEL]
+                merged_count += 1
+                injected_count += len(fresh)
+
+    if injected_count > 0:
+        export_to_file(plus_cats, plus_data, LIVE_PLUS_FILE)
+        print(f"⚡ live_plus.txt 国内/港澳台分类已刷新: {merged_count} 个频道注入 {injected_count} 条热流")
+    else:
+        print("ℹ️ live_plus.txt 国内/港澳台分类暂无新增热流，保持原样")
+
+
+def export_m3u(txt_path: Path, m3u_path: Path):
+    """将 DIYP TXT 直播列表同步导出为标准 M3U 文件（供 uz 影视等客户端使用）。"""
+    if not txt_path.exists():
+        return
+
+    lines = ["#EXTM3U"]
+    current_cat = "未分类"
+    channel_entries = 0
+
+    for raw_line in txt_path.read_text(encoding="utf-8", errors="ignore").splitlines():
+        line = raw_line.strip()
+        if not line or line.startswith(("#EXTM3U", "//")):
+            continue
+        if ",#genre#" in line.lower():
+            current_cat = line.split(",", 1)[0].strip()
+            continue
+        if "," not in line:
+            continue
+        name, url = line.split(",", 1)
+        name = name.strip()
+        url = url.strip()
+        if not name or not url:
+            continue
+        lines.append(f'#EXTINF:-1 group-title="{current_cat}",{name}')
+        lines.append(url)
+        channel_entries += 1
+
+    m3u_path.write_text("\n".join(lines) + "\n", encoding="utf-8")
+    print(f"💾 成功同步导出 {m3u_path.name}: {channel_entries} 条流")
+
+
 def main():
     print("🚀 启动 IPTV 智能冷热双池融合引擎 (Carbon-Engine)...")
 
@@ -364,6 +437,7 @@ def main():
 
     # 2. 拉取最新测活上游数据
     upstream_content = fetch_upstream_content()
+    upstream_streams = {}
 
     # 3. 如果成功拉取上游，执行深度语义对齐与热流注入
     if upstream_content:
@@ -373,8 +447,11 @@ def main():
     else:
         print("⚠️ 上游拉取失败，触发安全熔断保护机制：直接基于底库输出，防止线上服务断流！")
 
-    # 4. 原子化覆写 live.txt
+    # 4. 原子化覆写 live.txt，同步刷新 live_plus.txt 国内流并导出 M3U
     export_to_file(categories, base_data, OUTPUT_FILE)
+    refresh_live_plus(upstream_streams)
+    export_m3u(OUTPUT_FILE, LIVE_M3U_FILE)
+    export_m3u(LIVE_PLUS_FILE, LIVE_PLUS_M3U_FILE)
     print("🎉 冷热融合保活流程全部完成！")
 
 
