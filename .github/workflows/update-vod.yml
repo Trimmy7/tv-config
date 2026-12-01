@@ -12,7 +12,7 @@ permissions:
 jobs:
   test-and-update:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 8
 
     steps:
       - name: 📥 Checkout Repository
@@ -28,6 +28,7 @@ jobs:
       - name: ⚡ Run VOD, Live & Warehouse Auto-Update
         run: |
           python3 scripts/update_vod.py
+          python3 scripts/refresh_live_plus_fast.py
           python3 scripts/update_warehouse.py
 
       - name: 📤 Commit and Push if Changed

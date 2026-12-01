@@ -5,7 +5,7 @@
 - **GitHub 仓库**：[Trimmy7/tv-config](https://github.com/Trimmy7/tv-config)
 - **底层特性**：
   - 核心采用标准苹果 CMS（MacCMS v10 JSON API，Type: 1），无 Java `.jar` 依赖，无网盘扫码限制，全平台秒播。
-  - **⚡ GitHub Actions 自动化运维**：每 6 小时自动并发测活 21+ 候选采集源、从活跃上游自动发现并同步多仓静态镜像（`mirrors/` + `warehouse.json`），同时刷新直播源（`live.txt`、`live_plus.txt` 及对应 M3U）。
+  - **⚡ GitHub Actions 自动化运维**：每 6 小时自动并发测活 21+ 候选采集源、从活跃上游自动发现并同步多仓静态镜像（`mirrors/` + `warehouse.json`），同时刷新国内直播热流与海外 FAST 直播源（`live.txt`、`live_plus.txt` 及对应 M3U）。
 
 ---
 
