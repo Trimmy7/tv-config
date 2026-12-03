@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-02T14:58:54Z",
+  "updated_at_utc": "2026-12-03T19:24:41Z",
   "mirrors": [
     {
       "name": "🍚 饭太硬线路",
@@ -8,8 +8,8 @@
       "source_url": "http://www.饭太硬.net/tv",
       "status": "UPDATED",
       "detail": "Base64 sites~52",
-      "bytes": 18415,
-      "updated_at_utc": "2026-12-02T14:58:53Z"
+      "bytes": 18403,
+      "updated_at_utc": "2026-12-03T19:24:39Z"
     },
     {
       "name": "🐱 肥猫线路",
@@ -19,7 +19,7 @@
       "status": "UPDATED",
       "detail": "AES-CBC sites~41",
       "bytes": 25340,
-      "updated_at_utc": "2026-12-02T14:58:54Z"
+      "updated_at_utc": "2026-12-03T19:24:41Z"
     },
     {
       "name": "🐮 王二小放牛娃",
@@ -27,9 +27,9 @@
       "fixed_url": "https://ghfast.top/https://raw.githubusercontent.com/Trimmy7/tv-config/main/mirrors/wex.json",
       "source_url": "http://tvbox.王二小放牛娃.top",
       "status": "UPDATED",
-      "detail": "JSON sites~95",
-      "bytes": 33087,
-      "updated_at_utc": "2026-12-02T14:58:53Z"
+      "detail": "JSON sites~98",
+      "bytes": 33850,
+      "updated_at_utc": "2026-12-03T19:24:40Z"
     },
     {
       "name": "🐟 摸鱼儿线路",
@@ -39,7 +39,7 @@
       "status": "UPDATED",
       "detail": "JSON sites~104",
       "bytes": 34922,
-      "updated_at_utc": "2026-12-02T14:58:52Z"
+      "updated_at_utc": "2026-12-03T19:24:39Z"
     },
     {
       "name": "🍃 南风线路",
@@ -49,7 +49,7 @@
       "status": "UPDATED",
       "detail": "AES-CBC sites~96",
       "bytes": 69865,
-      "updated_at_utc": "2026-12-02T14:58:53Z"
+      "updated_at_utc": "2026-12-03T19:24:39Z"
     }
   ]
 }
