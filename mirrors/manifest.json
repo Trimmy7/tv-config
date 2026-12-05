@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-05T00:45:49Z",
+  "updated_at_utc": "2026-12-05T15:23:56Z",
   "mirrors": [
     {
       "name": "🍚 饭太硬线路",
@@ -9,7 +9,7 @@
       "status": "UPDATED",
       "detail": "Base64 sites~52",
       "bytes": 18399,
-      "updated_at_utc": "2026-12-05T00:45:46Z"
+      "updated_at_utc": "2026-12-05T15:23:50Z"
     },
     {
       "name": "🐱 肥猫线路",
@@ -19,7 +19,7 @@
       "status": "UPDATED",
       "detail": "AES-CBC sites~41",
       "bytes": 25340,
-      "updated_at_utc": "2026-12-05T00:45:49Z"
+      "updated_at_utc": "2026-12-05T15:23:56Z"
     },
     {
       "name": "🐮 王二小放牛娃",
@@ -29,7 +29,7 @@
       "status": "UPDATED",
       "detail": "JSON sites~98",
       "bytes": 33848,
-      "updated_at_utc": "2026-12-05T00:45:47Z"
+      "updated_at_utc": "2026-12-05T15:23:51Z"
     },
     {
       "name": "🐟 摸鱼儿线路",
@@ -39,7 +39,7 @@
       "status": "UPDATED",
       "detail": "JSON sites~104",
       "bytes": 34922,
-      "updated_at_utc": "2026-12-05T00:45:46Z"
+      "updated_at_utc": "2026-12-05T15:23:50Z"
     },
     {
       "name": "🍃 南风线路",
@@ -47,9 +47,9 @@
       "fixed_url": "https://ghfast.top/https://raw.githubusercontent.com/Trimmy7/tv-config/main/mirrors/nanfeng.txt",
       "source_url": "https://ghfast.top/https://raw.githubusercontent.com/yoursmile66/TVBox/main/XC.json",
       "status": "UPDATED",
-      "detail": "AES-CBC sites~98",
-      "bytes": 70761,
-      "updated_at_utc": "2026-12-05T00:45:46Z"
+      "detail": "AES-CBC sites~100",
+      "bytes": 71593,
+      "updated_at_utc": "2026-12-05T15:23:50Z"
     }
   ]
 }
