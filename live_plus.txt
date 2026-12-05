@@ -1085,6 +1085,10 @@ Global News Regina,https://jmp2.uk/plu-62cbff53ca8f2200080253b5.m3u8
 Global News Edmonton,https://jmp2.uk/plu-62cbf2de1fba5f0007e47d9c.m3u8
 NBC Los Angeles News,https://jmp2.uk/plu-65790cda6e4f6a0008768764.m3u8
 WeatherNation Los Angeles,https://jmp2.uk/plu-61e9af6bfbbcc6000700119b.m3u8
+CBC News BC,https://jmp2.uk/stvp-CA15000018F
+CBC News Newfoundland & Labrador,https://jmp2.uk/stvp-CA4600003GV
+CNN,https://jmp2.uk/stvp-GBBD8000016N
+Euronews LIVE,https://jmp2.uk/stvp-GB2600019ON
 欧美电影剧集,#genre#
 Mr Bean Live Action,https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-671a924b79fce6628115432c/?X-Plex-Token=9KLQ-85tNAcS-Ga6sTcj
 Mr Bean Live Action,https://s11host2.localnow.api.cms.amdvids.com/v1/master/c189661feba961c19bc5fb60b57879ee9b84548a/config13/master.m3u8?ads.cdnhost=s11host2.localnow.api.cms.amdvids.com&ads.playbackid=CB5CDBE8-57CC-42D0-BED6-E5979B26EE80&ads.n1=rule_id&ads.v1=3DD25AFA-F895-4BAA-9D6D-089AAD5E7187-1781621125&ads.n3=qp_content_id&ads.v3=CB5CDBE8-57CC-42D0-BED6-E5979B26EE80&ads.n4=content_name&ads.v4=Mr.%20Bean%20Live%20Action&ads.n21=channel_rating&ads.v21=TV-PG&ads.n22=us_privacy&ads.v22=1NYY&ads.n23=gpp&ads.v23=&ads.n24=content_custom_3_param&ads.v24=channel&ads.n25=channel_title&ads.v25=Mr.%20Bean%20Live%20Action&ads.n26=ip&ads.v26=187.14.239.54&ads.n27=app_name&ads.v27=&ads.n28=channel_company_id&ads.v28=AMDP500504&ads.n29=content_livestream&ads.v29=1&ads.n30=channel_name&ads.v30=Mr.%20Bean%20Live%20Action&ads.n31=w&ads.v31=1920&ads.n32=app_bundle&ads.v32=&ads.n33=channel_language&ads.v33=en&ads.n34=content_type&ads.v34=channel&ads.n35=channel_ext_id&ads.v35=&ads.n36=channel_genre&ads.v36=Comedy&ads.n37=ua&ads.v37=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F122.0.0.0%20Safari%2F537.36&ads.n38=h&ads.v38=1080&ads.n39=content_producer_name&ads.v39=Banijay%20Rights%20LTD&ads.n40=cust_devicename&ads.v40=desktop_web&ads.n41=pos&ads.v41=midroll&ads.n42=url&ads.v42=https%25253A%25252F%25252Flocalnow.com%25252Fchannels%25252Fcbs-news-chicago-hyperlocal&ads.n43=ifa_type&ads.v43=&ads.n44=content_custom_2_param&ads.v44=AMDB013679&ads.n45=content_provider&ads.v45=mr-bean-live-action&ads.n46=channel_corp&ads.v46=Banijay%20Rights%20LTD&ads.n47=device_make&ads.v47=&ads.n48=app_store_url&ads.v48=&ads.n49=device_type&ads.v49=&ads.n50=did&ads.v50=&ads.n51=content_custom_1_param&ads.v51=CB5CDBE8-57CC-42D0-BED6-E5979B26EE80&ads.n52=device_model&ads.v52=&ads.n53=app_version&ads.v53=0.0.0&ads.n54=channel_brand_id&ads.v54=AMDB013679&ads.n55=channel_id&ads.v55=CB5CDBE8-57CC-42D0-BED6-E5979B26EE80&ads.n56=network_name&ads.v56=mr-bean-live-action&ads.n57=dnt&ads.v57=&ads.n58=gpp_sid&ads.v58=
@@ -1512,16 +1516,21 @@ Pluto Classic Movie Westerns,https://jmp2.uk/plu-66dad50215d2c60008d7afbd.m3u8
 NCIS: Los Angeles,https://jmp2.uk/plu-66a106c8a79dea0008aa5ef3.m3u8
 Nonstop Drama,https://jmp2.uk/plu-62fb9ade112ca70007d8441d.m3u8
 Pluto TV Drama,https://jmp2.uk/plu-5b4e92e4694c027be6ecece1.m3u8
+Pluto TV Drama,https://jmp2.uk/plu-5ddf91149880d60009d35d27.m3u8
 Pluto TV Action,https://jmp2.uk/plu-561d7d484dc7c8770484914a.m3u8
+Pluto TV Action,https://jmp2.uk/plu-5dbfeb961b411c00090b52b3.m3u8
+Pluto TV Action,https://jmp2.uk/stvp-GBAK3504503A
 Pluto TV Anime Movies,https://jmp2.uk/plu-67ed8f7e443f0671bc2b2368.m3u8
 Pluto TV Family Movie Club,https://jmp2.uk/plu-5dc3fc6b9133f500099c7d98.m3u8
 Pluto TV Fantasy & Horror,https://jmp2.uk/plu-685041d936c9361b1921c26c.m3u8
 Pluto TV More 80's Action,https://jmp2.uk/plu-6a6a16539547fd4fec08fa33.m3u8
 Pluto TV Movies,https://jmp2.uk/plu-5ad8d3a31b95267e225e4e09.m3u8
+Pluto TV Movies,https://jmp2.uk/stvp-GBAK3504504A
 Pluto TV Reaction,https://jmp2.uk/plu-617b37b361e0fd0008cfd8c5.m3u8
 Pluto TV Sci-fi Series,https://jmp2.uk/plu-619247c34a270700077c8415.m3u8
 Pluto TV Drama Movies,https://jmp2.uk/plu-62bdb0bcd707b9000739d2e5.m3u8
 Pluto TV Thrillers,https://jmp2.uk/plu-5b4e69e08291147bd04a9fd7.m3u8
+Pluto TV Thrillers,https://jmp2.uk/plu-5dbfedccc563080009b60f4a.m3u8
 Pluto TV Mystery Drama,https://jmp2.uk/plu-6b04d1bfbd09e527332ff91c.m3u8
 Pluto TV Royal Drama,https://jmp2.uk/plu-6a4fd96d7652851fb490204f.m3u8
 Sitcom Legends,https://jmp2.uk/plu-633354b63df9700007f6a1b7.m3u8
@@ -1530,7 +1539,10 @@ South Park: Welcome to Canada!,https://jmp2.uk/plu-663115d923e24f000843b49c.m3u8
 Star Trek: Deep Space Nine,https://jmp2.uk/plu-65c69bbfd77d450008c7ffee.m3u8
 Star Trek: The Next Generation,https://jmp2.uk/plu-695c32e61ca20bb8ca802eb9.m3u8
 TV Land Drama,https://jmp2.uk/plu-5d40bebc5e3d2750a2239d7e.m3u8
+TV Land Drama,https://jmp2.uk/stvp-USBB3500002FL
 TV Land Sitcoms,https://jmp2.uk/plu-5c2d64ffbdf11b71587184b8.m3u8
+TV Land Sitcoms,https://jmp2.uk/stvp-USBA300019WF
+TV Land Sitcoms,https://jmp2.uk/plu-6abab32a198ce62db3f7e54d.m3u8
 South Park: Kenny Collection,https://jmp2.uk/plu-65df47f428730900089f83ac.m3u8
 South Park: Stan Collection,https://jmp2.uk/plu-65df48ba28730900089f8480.m3u8
 Star Trek,https://jmp2.uk/plu-5efbd39f8c4ce900075d7698.m3u8
@@ -1538,8 +1550,19 @@ Star Trek: The Motion Pictures,https://jmp2.uk/plu-6675c88da1d7ad00084762cb.m3u8
 Western TV,https://jmp2.uk/plu-5e8df4bc16e34700077e77d3.m3u8
 UPN Sitcoms Pluto TV,https://jmp2.uk/plu-6a8dd1d49547fd4fecc14d86.m3u8
 Action Movies - Rakuten TV,https://jmp2.uk/stvp-GB2600015OS
+Action Movies - Rakuten TV,https://action-rakuten-tv-uk.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-hls-aes128-rtv-6065-playout/master.m3u8?ads.app_bundle=&ads.app_name=LG%20Channel%20Plus&ads.app_store_url=&ads.app_version=&ads.brand_name=&ads.content_livestream=0&ads.device_lmt=&ads.device_model=&ads.did=&ads.fck=&ads.gdpr_consent=&ads.givn=&ads.ifa_type=&ads.inv_partner_domain=rakuten.tv&ads.market=uk&ads.platform=lg_channelplus&ads.pod_type=playerpage_midroll&ads.rtv_channel_name=action-rakuten-tv_uk&ads.rtv_content_id=6065&ads.rtv_language=en&ads.viewsize=&channel_id=6065&disable_subtitles=true&publishing_platform_id=2&tenant_identifier=rtv
 ALL ACTION,https://jmp2.uk/stvp-USBB2300001QP
 Warner Bros. TV Sweet Escapes,https://jmp2.uk/plu-6532e7fa045c3d0008514ca7.m3u8
+Cinevault Westerns,https://jmp2.uk/stvp-USAK3508709A
+CINEVAULT: Classics,https://jmp2.uk/stvp-USBB3200015M8
+FilmRise Horror,https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-66ea09a39502c5778b828d43/?X-Plex-Token=9KLQ-85tNAcS-Ga6sTcj
+Hallmark Holiday Favorites,https://jmp2.uk/stvp-USBD270001633
+Hot Wheels Action,https://jmp2.uk/stvp-US2900013AY
+Icon Film Channel,https://jmp2.uk/stvp-GB12000052F
+Genie K-Drama,https://jmp2.uk/stvp-US2000012KX
+Genie K-Movie,https://jmp2.uk/stvp-US200001137
+Movie Hub Romance,https://jmp2.uk/stvp-USBD3500033U0
+Movie Hub Holiday,https://jmp2.uk/stvp-US3600007N4
 欧美纪录探索,#genre#
 Fox Soul,https://jmp2.uk/stvp-USBA300032J7
 Fox Soul,https://s11host2.localnow.api.cms.amdvids.com/v1/master/c189661feba961c19bc5fb60b57879ee9b84548a/config13/playlist.m3u8?ads.cdnhost=s11host2.localnow.api.cms.amdvids.com&ads.playbackid=4B4E8CD0-637B-4CC8-A407-59A26CC06775&ads.n1=rule_id&ads.v1=CA34390D-452C-4830-B084-998E2DB1A079-1755113457&ads.n3=qp_content_id&ads.v3=4B4E8CD0-637B-4CC8-A407-59A26CC06775&ads.n4=content_name&ads.v4=FOX%20Soul&ads.n21=content_custom_2_param&ads.v21=AMDB013652&ads.n22=dnt&ads.v22=&ads.n23=ifa_type&ads.v23=&ads.n24=content_livestream&ads.v24=1&ads.n25=app_name&ads.v25=&ads.n26=channel_ext_id&ads.v26=&ads.n27=gpp&ads.v27=&ads.n28=app_version&ads.v28=0.0.0&ads.n29=content_custom_1_param&ads.v29=4B4E8CD0-637B-4CC8-A407-59A26CC06775&ads.n30=h&ads.v30=1080&ads.n31=content_provider&ads.v31=fox-soul&ads.n32=channel_genre&ads.v32=Entertainment&ads.n33=url&ads.v33=https%25253A%25252F%25252Flocalnow.com%25252Fchannels%25252Fcbs-news-chicago-hyperlocal&ads.n34=channel_title&ads.v34=FOX%20Soul&ads.n35=network_name&ads.v35=fox-soul&ads.n36=us_privacy&ads.v36=1YNY&ads.n37=w&ads.v37=1920&ads.n38=channel_name&ads.v38=FOX%20Soul&ads.n39=content_producer_name&ads.v39=Fox%20News%20Network&ads.n40=content_type&ads.v40=channel&ads.n41=content_custom_3_param&ads.v41=channel&ads.n42=channel_company_id&ads.v42=AMDP500565&ads.n43=device_make&ads.v43=&ads.n44=channel_rating&ads.v44=TV-PG&ads.n45=channel_corp&ads.v45=Fox%20News%20Network&ads.n46=ip&ads.v46=187.14.239.54&ads.n47=app_store_url&ads.v47=&ads.n48=channel_id&ads.v48=4B4E8CD0-637B-4CC8-A407-59A26CC06775&ads.n49=pos&ads.v49=midroll&ads.n50=ua&ads.v50=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F122.0.0.0%20Safari%2F537.36&ads.n51=device_model&ads.v51=&ads.n52=channel_brand_id&ads.v52=AMDB013652&ads.n53=cust_devicename&ads.v53=desktop_web&ads.n54=app_bundle&ads.v54=&ads.n55=did&ads.v55=&ads.n56=channel_language&ads.v56=en&ads.n57=device_type&ads.v57=&ads.n58=gpp_sid&ads.v58=
@@ -1931,9 +1954,11 @@ Pawn Stars Plus by History,https://jmp2.uk/plu-6aab1f18c349e6a78bb489ad.m3u8
 Pawn Stars Plus by History,https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-6ae282fe73700d3e4f499bf3/?X-Plex-Token=9KLQ-85tNAcS-Ga6sTcj
 Pluto TV Crime Movies,https://jmp2.uk/plu-5f4d8594eb979c0007706de7.m3u8
 Pluto TV Animals,https://jmp2.uk/plu-5ddf8ea0d000120009bcad83.m3u8
+Pluto TV Animals,https://jmp2.uk/stvp-GBAJ700001FH
 Pluto TV Crime Thrillers,https://jmp2.uk/plu-6a300571cdfd39da91df9159.m3u8
 Pluto TV Military,https://jmp2.uk/plu-5bb3fea0f711fd76340eebff.m3u8
 Pluto TV Science,https://jmp2.uk/plu-563a970aa1a1f7fe7c9daad7.m3u8
+Pluto TV Science,https://jmp2.uk/plu-5d9492c77ea6f99188738ff1.m3u8
 Pluto TV American True Crime,https://jmp2.uk/plu-692ebafce72f03e07e7df985.m3u8
 Pluto TV Retro Crime Action,https://jmp2.uk/plu-69aee8a1acb7eb0bb68df641.m3u8
 Smithsonian Channel Selects,https://jmp2.uk/plu-5f21ea08007a49000762d349.m3u8
@@ -1942,6 +1967,20 @@ Unsolved Mysteries with Dennis Farina,https://jmp2.uk/plu-68e3c37c19f32ffa27bae9
 60 Days In by A&E,https://jmp2.uk/stvp-USBD42000073E
 Alone By History,https://jmp2.uk/stvp-USBD27000156I
 American Pickers by History,https://jmp2.uk/stvp-USBD3500041ZF
+BuzzFeed Unsolved,https://jmp2.uk/stvp-US2600022YJ
+Biography: The Icons,https://jmp2.uk/stvp-US26000201N
+Crime 24/7,https://jmp2.uk/stvp-USAK3508703A
+Crime Network,https://jmp2.uk/stvp-GBBD4100010H1
+Crime Zone,https://jmp2.uk/stvp-USBB36000040M
+Curiosity Motores,https://jmp2.uk/stvp-US2200003ZN
+Curiosity Animales,https://jmp2.uk/stvp-US2200001IY
+History 365,https://jmp2.uk/stvp-USBD35000428O
+Ghost Stories,https://jmp2.uk/stvp-US4200004KK
+Hoarders by A&E,https://jmp2.uk/stvp-USBD4200009Y4
+Intervention by A&E,https://jmp2.uk/stvp-USBD3500040WX
+Military Heroes,https://jmp2.uk/stvp-USBC39000204J
+Modern Marvels Presented by History,https://jmp2.uk/stvp-USBB5200025DO
+Oxygen True Crimes Archive,https://jmp2.uk/stvp-US1900005VB
 欧美体育,#genre#
 Red Bull TV ES,https://886bd3fbc782459f8de7555d32d7e9ce.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-957-WORBLATAMESFAST-WHALETVPLUS/957/whaletvplus/hls/master/playlist.m3u8
 Red Bull TV UK,https://1a3566cb46914c5499fbc86fbc4ac87e.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-932-WORBUKENFAST-WHALETVPLUS/932/whaletvplus/hls/master/playlist.m3u8
@@ -2255,6 +2294,9 @@ MLB,https://jmp2.uk/plu-5e66968a70f34c0007d050be.m3u8
 MLB,https://linear-847.frequency.stream/dist/lg-us/847/hls/master/playlist.m3u8?aws.brightLineAdSignalingEnabled=true
 Pluto TV Sports,https://jmp2.uk/plu-5d7677fa2ec536ce1d587eeb.m3u8
 Zuffa Boxing Prelims,https://jmp2.uk/plu-6a4eb535269be3853419f4c7.m3u8
+Combate Global MMA,https://jmp2.uk/stvp-US4600006R8
+MLB Channel,https://jmp2.uk/stvp-US1400001WV
+MotorRacing,https://jmp2.uk/stvp-GBBA1500006H6
 欧美娱乐少儿音乐,#genre#
 Nicktoons,https://jmp2.uk/plu-654ca7f92c1d3300086b608c.m3u8
 Nicktoons,http://41.205.93.154/NICKTOONS/index.m3u8
@@ -4178,10 +4220,13 @@ Most Haunted: Unseen,https://jmp2.uk/plu-68e3bffe1cfcd7541d59090f.m3u8
 Hercules: The Legendary Journeys,https://jmp2.uk/plu-68e38aaf8082ad3760def7bc.m3u8
 Hercules: The Legendary Journeys,https://d1bl6tskrpq9ze.cloudfront.net/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99984011&ads.xumo_streamId=99984011&ads.channelId=99984011&ads.ad_tag_id=129688&ads.csid=lgchannels_uk_hercules_ssai&ads.channelName=hercules&ads.xumo_contentName=hercules&ads.xumo_contentId=3913&ads.xumo_providerName=hercules&ads.xumo_providerId=3913&ads.content_category=IAB1-7&ads.content_genre=Entertainment%2CAction%2CDrama%2CGD&ads.content_language=en&ads.content_rating=bbfc-u&ads.coppa=0&ads.livestream=0&ads.prodq=1&aws.brightLineAdSignalingEnabled=true
 Pluto TV Classic TV,https://jmp2.uk/plu-5d134a74ca91eedee1630faa.m3u8
+Pluto TV Classic TV,https://jmp2.uk/stvp-GBAK3504525A
 Pluto TV Conspiracy,https://jmp2.uk/plu-5d4ae94ef1a1bbb350ca41bb.m3u8
+Pluto TV Conspiracy,https://jmp2.uk/stvp-GBBA33000356L
 Pluto TV Erotica,https://jmp2.uk/plu-65a7ab137bdc8d0008487dfb.m3u8
 Pluto TV Britain at War,https://jmp2.uk/plu-625e8cb585ef320007806caf.m3u8
 Pluto TV Comedy,https://jmp2.uk/plu-5a4d3a00ad95e4718ae8d8db.m3u8
+Pluto TV Comedy,https://jmp2.uk/plu-62e92178946c8000079a3160.m3u8
 Pluto TV Alien Invasion,https://jmp2.uk/plu-6462190b7cb4b1000862dd60.m3u8
 Pluto TV Investigation,https://jmp2.uk/plu-63808dc806aa4700075f319a.m3u8
 Pluto TV Game Shows,https://jmp2.uk/plu-6036e7c385749f00075dbd3b.m3u8
@@ -4192,91 +4237,264 @@ Pluto TV PetrolHeads,https://jmp2.uk/plu-65a7b0814a10d800085ff2df.m3u8
 Pluto TV Pride,https://jmp2.uk/plu-69fa3faab9c0f0d444e64de3.m3u8
 Pluto TV Retro Toons,https://jmp2.uk/plu-5c5c2b9d8002db3c3e0b1c6d.m3u8
 Pluto TV Romance,https://jmp2.uk/plu-5a66795ef91fef2c7031c599.m3u8
+Pluto TV Romance,https://jmp2.uk/stvp-GBAK3504522A
 Pluto TV Space,https://jmp2.uk/plu-5dbc2f98777f2e0009934ae7.m3u8
 Pluto TV British Comedy,https://jmp2.uk/plu-638e11951177840007fdd6b2.m3u8
 Pluto TV Spotlight,https://jmp2.uk/plu-5ba3fb9c4b078e0f37ad34e8.m3u8
 Pluto TV Advent Calendar,https://jmp2.uk/plu-6712256349c4060008e9e0f0.m3u8
 Pluto TV Anime,https://jmp2.uk/plu-5812b7d3249444e05d09cc49.m3u8
+Pluto TV Anime,https://jmp2.uk/plu-68d25b620a0f3829b116bb6f.m3u8
 Pluto TV Adventure,https://jmp2.uk/plu-69d7ebb726eeec84158e28cb.m3u8
+Pluto TV Adventure,https://jmp2.uk/plu-653bdb0fbdf3cf00089cc395.m3u8
 Pluto TV 90s Hit Comedy,https://jmp2.uk/plu-6a315581df0b6d462c18397e.m3u8
 Pluto TV Classic TV Variety,https://jmp2.uk/plu-68d25c623175a2780d051d3a.m3u8
 Pluto TV Terror,https://jmp2.uk/plu-5c6dc88fcd232425a6e0f06e.m3u8
 Relic Hunter,https://jmp2.uk/plu-68e3b6112baff9f069d02540.m3u8
+Relic Hunter,https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-68e032fd8bbd79d66c631ab0/?X-Plex-Token=9KLQ-85tNAcS-Ga6sTcj
+Relic Hunter,https://epg.provider.plex.tv/library/parts/697140a85d851f5e69414688-68e032fd8bbd79d66c631ab0/?X-Plex-Token=9KLQ-85tNAcS-Ga6sTcj
 Ridiculousness,https://jmp2.uk/plu-6996296087742204bff43147.m3u8
 Pluto TV Franchise Favorites,https://jmp2.uk/plu-68fbf8101d26140175db8b58.m3u8
 Qello Concerts,https://jmp2.uk/plu-696998915a0ae9e1b563f0c6.m3u8
+Qello Concerts,https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-5fe27da28c198b002d179199/?X-Plex-Token=9KLQ-85tNAcS-Ga6sTcj
+Qello Concerts,https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-62d7f68fb19cbf65dc7bef7c/?X-Plex-Token=9KLQ-85tNAcS-Ga6sTcj
 Pluto TV Mistletoe,https://jmp2.uk/plu-5d9ccd538661290009ecbdb7.m3u8
+Pluto TV Mistletoe,https://jmp2.uk/plu-5dc039c65b56d0000945af0e.m3u8
 River Monsters,https://jmp2.uk/plu-682453731295f98347e92da8.m3u8
+River Monsters,https://jmp2.uk/stvp-GB2100006GK
+River Monsters,https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-68dcb62667386a41d59918db/?X-Plex-Token=9KLQ-85tNAcS-Ga6sTcj
 Rules Of Engagement,https://jmp2.uk/plu-66275fd09e68c200089e0335.m3u8
+Rules Of Engagement,https://amg00497-lgus-amg00497c5-lg-us-4269.playouts.now.amagi.tv/playlist/amg00497-lgelectronicsusafast-rulesofengagement-lgus/playlist.m3u8
 Sabrina The Teenage Witch,https://jmp2.uk/plu-66276091cee0d900085fe053.m3u8
+Sabrina The Teenage Witch,https://jmp2.uk/plu-6ad7c302365deb3f0242d25b.m3u8
 Pluto TV Reality,https://jmp2.uk/plu-5d8bf0b06d2d855ee15115e3.m3u8
+Pluto TV Reality,https://jmp2.uk/plu-5bd8186d53ed2c6334ea0855.m3u8
+Pluto TV Reality,https://jmp2.uk/plu-67922858b83355184c699699.m3u8
 Pluto TV Retro Kid,https://jmp2.uk/plu-6408b41b83f58900081d91ad.m3u8
 Pluto TV Recent Releases,https://jmp2.uk/plu-6aa043fe0c9f5239c2c508c2.m3u8
 Sister Sister,https://jmp2.uk/plu-6695294632e25300084bb61b.m3u8
 Sketchy AF,https://jmp2.uk/plu-67882c1c7b11714b795c2008.m3u8
 Six Million Dollar Man,https://jmp2.uk/plu-68e38b005c876cf730fcbf0f.m3u8
 Pluto TV Snooker 900,https://jmp2.uk/plu-655b7cbb2c46f300086f0afa.m3u8
+Pluto TV Snooker 900,https://jmp2.uk/plu-639b4f75d3d35c0007d37b30.m3u8
 Pluto TV TGIF Comedy,https://jmp2.uk/plu-6a71f490f5f14c2045cd6118.m3u8
 Reno Rehab,https://jmp2.uk/plu-62fb6057f923fb0007eafb24.m3u8
 Reno Duo,https://jmp2.uk/plu-62fb61992443200008c59aef.m3u8
 Romance 365,https://jmp2.uk/plu-62fb6cd97b90e60007bc318a.m3u8
 That Peter Crouch Podcast,https://jmp2.uk/plu-69b91797611b4a9fce103037.m3u8
+That Peter Crouch Podcast,https://stream.ads.ottera.tv/playlist.m3u8?network_id=16996&avod=1&coppa=0&td=6&custom_targeting=html5&custom_4=lg_channels_uk&player_height=720&player_width=1280&content_channel=lg_channels&content_dist_name=lg_channels&device_os=html5&gender=not_specified&yob=0&livestream=1&custom_param_1=tv&custom_param_4=lg_channels&custom_param_5=html5&keep_scte=1
 That's Christmas,https://jmp2.uk/plu-64c37e710e086a0009e824ab.m3u8
 The Amazing Race,https://jmp2.uk/plu-5f21e8a6e2f12b000755afdb.m3u8
+The Amazing Race,https://jmp2.uk/stvp-US390001557
 The Andy Griffith Show,https://jmp2.uk/plu-60f75178e7f8aa0007e9c259.m3u8
+The Andy Griffith Show,https://jmp2.uk/plu-62e9145ec07f2a00070e68dc.m3u8
 The Challenge,https://jmp2.uk/plu-5d48685da7e9f476aa8a1888.m3u8
+The Challenge,https://jmp2.uk/stvp-USBB3500001O6
+The Challenge,https://jmp2.uk/plu-64f8a22a3efb510008245df0.m3u8
 Sala de Emergencias: Historias Inéditas,https://jmp2.uk/plu-66ba53cda4ee2700083fac09.m3u8
 Sailor Moon,https://jmp2.uk/plu-637e55347427a40007fac703.m3u8
+Sailor Moon,https://jmp2.uk/stvp-US2000015Z1
+Sailor Moon,https://jmp2.uk/stvp-CA2000002N3
 Rustic Retreats,https://jmp2.uk/plu-6565430c9d5ac4000822f508.m3u8
 The Bionic Woman,https://jmp2.uk/plu-677fb08f5b68381e2dbfd5af.m3u8
+The Bionic Woman,https://d1bl6tskrpq9ze.cloudfront.net/hls/master.m3u8?ads.xumo_channelId=99984004&ads.xumo_streamId=99984004&ads.channelId=99984004&ads.ad_tag_id=40081&ads.csid=lgchannels_uk_bionicwoman_ssai&ads.channelName=bionicwoman_uk&ads.xumo_contentName=bionicwoman&ads.xumo_contentId=3913&ads.xumo_providerName=bionicwoman&ads.xumo_providerId=3913&ads.content_category=IAB1-7&ads.content_genre=entertainment&ads.content_language=en&ads.content_rating=bbfc-15&ads.coppa=0&ads.livestream=0&ads.prodq=1
 The Love Boat,https://jmp2.uk/plu-5f7794a788d29000079d2f07.m3u8
 Shop LC,https://jmp2.uk/plu-68ee9a999938143525bfc385.m3u8
 The Twilight Zone,https://jmp2.uk/plu-67352ed93a61d4000881f9fa.m3u8
 The Smurfs,https://jmp2.uk/plu-68b5a97fc8ef6afa31138718.m3u8
 The Real Housewives,https://jmp2.uk/plu-677fb115a4af36ad50113e56.m3u8
+The Real Housewives,https://d1bl6tskrpq9ze.cloudfront.net/hls/master.m3u8?ads.xumo_channelId=99984007&ads.xumo_streamId=99984007&ads.channelId=99984007&ads.ad_tag_id=40082&ads.csid=lgchannels_uk_therealhousewives_ssai&ads.channelName=therealhousewives_uk&ads.xumo_contentName=therealhousewives&ads.xumo_contentId=3913&ads.xumo_providerName=therealhousewives&ads.xumo_providerId=3913&ads.content_category=IAB1-7&ads.content_genre=Reality%2520TV&ads.content_language=en&ads.content_rating=bbfc-15&ads.coppa=0&ads.livestream=0&ads.prodq=1
 The Therapy Crouch,https://jmp2.uk/plu-69b917d632eb9227dd6b427e.m3u8
+The Therapy Crouch,https://stream.ads.ottera.tv/playlist.m3u8?network_id=16988&avod=1&coppa=0&td=6&custom_targeting=html5&custom_4=lg_channels_uk&player_height=720&player_width=1280&content_channel=lg_channels&content_dist_name=lg_channels&device_os=html5&gender=not_specified&yob=0&livestream=1&custom_param_1=tv&custom_param_4=lg_channels&custom_param_5=html5&keep_scte=1
 Three's Company,https://jmp2.uk/plu-5ef3977e5d773400077de284.m3u8
+Three's Company,https://jmp2.uk/plu-64ca723a2bc49300081a8966.m3u8
+Three's Company,https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-66a2dcfa0b91165254efdb42/?X-Plex-Token=9KLQ-85tNAcS-Ga6sTcj
 The First 48,https://jmp2.uk/stvp-US3300011V9
+The First 48,https://jmp2.uk/plu-6ad9003ec7dcaeb9825ded70.m3u8
+The First 48,https://jmp2.uk/stvp-CA4700017S7
 Rugby Pass TV,https://jmp2.uk/stvp-US1000004YJ
+Rugby Pass TV,https://jmp2.uk/plu-66f137cb483d460008ece053.m3u8
+Rugby Pass TV,https://jmp2.uk/stvp-GB330000144
 Vevo '80s,https://jmp2.uk/plu-5fd7b8bf927e090007685853.m3u8
+Vevo '80s,https://jmp2.uk/stvp-USBD300012YC
 Strawberry Shortcake and Friends,https://jmp2.uk/plu-667f393836a2f90008fd17c0.m3u8
 Vevo Country,https://jmp2.uk/plu-5da0d75e84830900098a1ea0.m3u8
+Vevo Country,https://jmp2.uk/stvp-USBC3600001RQ
+Vevo Country,https://jmp2.uk/stvp-CABC52000165E
 Stingray DJAZZ,https://jmp2.uk/plu-696689d13b9ce349c9be3a18.m3u8
+Stingray DJAZZ,https://jmp2.uk/stvp-USBD3500025GS
+Stingray DJAZZ,https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-62fc0150c67d52bddf74cc89/?X-Plex-Token=9KLQ-85tNAcS-Ga6sTcj
 Vevo 2K,https://jmp2.uk/plu-5fd7bca3e0a4ee0007a38e8c.m3u8
+Vevo 2K,https://jmp2.uk/stvp-USBB4400015F5
 Tastemade Smokehouse,https://jmp2.uk/plu-68509fe882d704acfc5bacd1.m3u8
 Teen Wolf,https://jmp2.uk/plu-6a15c9cfee864509203dd2af.m3u8
 Tortues Ninja TV,https://jmp2.uk/plu-62e9566e27ce19000732ec85.m3u8
 Wild 'N Out,https://jmp2.uk/plu-5d48678d34ceb37d3c458a55.m3u8
+Wild 'N Out,https://jmp2.uk/stvp-USBA3000100X
 Wild at Heart,https://jmp2.uk/plu-60817936fd2d70000763d2b2.m3u8
+Wild at Heart,https://jmp2.uk/stvp-GB24000118Y
+Wild at Heart,https://amg01487-amg01487c7-amgplt0029.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg01487-amg01487c7-amgplt0029/playlist.m3u8?coppa=0&network_name=All3Media+Fast
 World War TV,https://jmp2.uk/plu-6319ee0cf78bb10007ee5e6b.m3u8
+World War TV,https://jmp2.uk/stvp-GBBD1100001UI
+World War TV,https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-66c3d38a0c96eae5ef9a7cd4/?X-Plex-Token=9KLQ-85tNAcS-Ga6sTcj
 The Great Christmas Light Fight presented by Places & Spaces,https://jmp2.uk/plu-66fabb00d8eb45000862415c.m3u8
 Y2Kids TV,https://jmp2.uk/plu-56171fafada51f8004c4b40f.m3u8
 The Dog Whisperer with Caesar Millan,https://jmp2.uk/plu-66289716039f940008cf20a2.m3u8
 The X-Files,https://jmp2.uk/plu-6913e381b6bf26bb6e798c13.m3u8
+The X-Files,https://jmp2.uk/plu-691b023a7613e09a8b209539.m3u8
 Third Watch,https://jmp2.uk/plu-6ad7a8411beb399aadd298d3.m3u8
+Third Watch,https://jmp2.uk/plu-6ae9d288aae217e85689f5e1.m3u8
+Third Watch,https://amg00136-amg00136c174-amgplt0023.playout.now3.amagi.tv/ts-us-w2-n2/playlist/amg00136-amg00136c174-amgplt0023/playlist.m3u8?coppa=0&network_name=Warner+brothers+Discovery
 Touched By An Angel,https://jmp2.uk/plu-6a2b0edf201df02a8bfea30a.m3u8
+Touched By An Angel,https://jmp2.uk/plu-68504098f212bedacf63a7e1.m3u8
+Touched By An Angel,https://jmp2.uk/plu-6a56ae6e0cbe9fec861af567.m3u8
 Ultimate Builds,https://jmp2.uk/plu-656542ae4261ca00082154a8.m3u8
 iCarly TV,https://jmp2.uk/plu-6450209d939a5900084dba1d.m3u8
 100% Christmas - Rakuten TV,https://jmp2.uk/stvp-GB2600017PX
 Vevo '70s,https://jmp2.uk/plu-5f32f26bcd8aea00071240e5.m3u8
+Vevo '70s,https://jmp2.uk/stvp-USBD300011KQ
 &TV,https://jmp2.uk/stvp-GB800002OP
+&TV,https://285abc3a.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctZ2JfQW5kVFZfSExT/playlist.m3u8
 Vevo Pop,https://jmp2.uk/plu-5d93b635b43dd1a399b39eee.m3u8
+Vevo Pop,https://jmp2.uk/stvp-USBC3600008WY
+Vevo Pop,https://jmp2.uk/stvp-GBBC19000017V
 Amazon Live,https://jmp2.uk/stvp-US4900004KP
 AFV with Alfonso Ribeiro,https://jmp2.uk/stvp-US4100038R9
+AFV with Alfonso Ribeiro,https://jmp2.uk/stvp-CA4100007AK
 Vevo Íconos Latinos,https://jmp2.uk/plu-64d161c93c785e0008df575e.m3u8
 Vevo R&B,https://jmp2.uk/plu-5da0d83f66c9700009b96d0e.m3u8
+Vevo R&B,https://jmp2.uk/stvp-USBC3900009K5
 Angelique,https://jmp2.uk/stvp-US2200004HD
 8 Out Of 10 Cats,https://jmp2.uk/stvp-GB1800002FA
+8 Out Of 10 Cats,https://amg00627-banijay-amg00627c37-lg-gb-11075.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg00627-banijayfast-8outof10cats-lggb/playlist.m3u8
 Wired2Fish TV,https://jmp2.uk/plu-6a8d96996d62a56d3bdd959c.m3u8
 All-Out Reality,https://jmp2.uk/stvp-USBB4400016F9
 Autentic Travel,https://jmp2.uk/stvp-GB3200006AZ
+Autentic Travel,https://0317aa59be904633bd9a7ae4d5419bb8.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/LG-gb_AutenticTravel/playlist.m3u8
 XITE Rock x Metal,https://jmp2.uk/plu-623a1b5188ecdc0007c9ef5a.m3u8
+XITE Rock x Metal,https://jmp2.uk/stvp-USBB2300004KV
+XITE Rock x Metal,https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-68800806996f1a2fb393a6e5/?X-Plex-Token=9KLQ-85tNAcS-Ga6sTcj
 American Idol,https://jmp2.uk/stvp-GBBC2300001X5
 Wrestling Legends TV,https://jmp2.uk/plu-68c820525ec82769fdfcd104.m3u8
+Wrestling Legends TV,https://jmp2.uk/stvp-GB500013LT
+Wrestling Legends TV,https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-69ef8b53bc3725a10d8b1ea5/?X-Plex-Token=9KLQ-85tNAcS-Ga6sTcj
 Barbie and Friends,https://jmp2.uk/stvp-USBD490000209
 Barney and Friends,https://jmp2.uk/stvp-US1600011FY
+Barney and Friends,https://jmp2.uk/stvp-CA3900028KU
+Barney and Friends,https://d29h829bjuxghm.cloudfront.net/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99993100&ads.xumo_streamId=99993100&ads.channelId=99993100&ads.inventory_router_id=377&ads.csid=lgchannels_us_wildbrainbarneyandfriends_ssai&ads.channelName=WildBrain&ads.xumo_contentName=WildBrain&ads.xumo_contentId=1854&ads.xumo_providerName=WildBrain&ads.xumo_providerId=1854&ads.content_category=IAB1-7&ads.content_genre=Entertainment%2CFamily%2CGV&ads.content_language=en&ads.content_rating=tv-pg&ads.coppa=1&ads._fw_content_genre=Entertainment%2CFamily%2CGV&aws.brightLineAdSignalingEnabled=true
 The Wild Wild West,https://jmp2.uk/plu-664e640a0120f40008be4582.m3u8
+The Wild Wild West,https://jmp2.uk/plu-6a56add5f7dc4ada892d374b.m3u8
 batteryPOP,https://jmp2.uk/stvp-USBD3300012VX
+batteryPOP,https://jmp2.uk/stvp-CABD12000247O
 Barbie & Friends,https://jmp2.uk/stvp-GB1900006O6
 Artist of the Year,https://jmp2.uk/stvp-GB2700016H5
+Artist of the Year,https://d1kdeksltkpcza.cloudfront.net/30705/99984032/hls/master.m3u8?ads.xumo_channelId=99984032&ads.xumo_streamId=99984032&ads.csid=lgchannels_uk_skyartistoftheyear_ssai&ads.ad_tag_id=118334&ads.xumo_contentName=SkyArtistOfTheYear&ads.xumo_contentId=4044&ads.content_provider=SkyEntertainment&ads.content_category=iab1&ads.content_genre=entertainment&ads.content_rating=bbfc-pg&ads.coppa=0&ads.livestream=0&ads.prodq=1
 Anime All day,https://jmp2.uk/stvp-USAJ3504502A
+BuzzFeed Tasty,https://jmp2.uk/stvp-US2600021HU
+Beach Bonfire Vibes,https://jmp2.uk/stvp-US14000119Q
+Canela.TV,https://jmp2.uk/stvp-USBC39000080S
+Brave Wilderness,https://jmp2.uk/stvp-US2100010AB
+Bring It!,https://jmp2.uk/stvp-USBD17000040J
+Cash in the Attic,https://jmp2.uk/stvp-GB1200004J4
+Blippi,https://jmp2.uk/stvp-US9000032J
+Caught on Tape,https://jmp2.uk/stvp-US700007CV
+Bob Ross,https://jmp2.uk/stvp-CABC2300015UM
+Billboard TV,https://jmp2.uk/stvp-US1300003SW
+Celebrity Name Game,https://jmp2.uk/stvp-US1900010IY
+BuzzFeed Celeb,https://jmp2.uk/stvp-US400006304
+BizaarTV,https://jmp2.uk/stvp-US1700027JI
+Bon Appétit,https://jmp2.uk/stvp-USBC44000226R
+Cosmos,https://jmp2.uk/stvp-US2900025U8
+Clarity 4K,https://jmp2.uk/stvp-USBA3800005NI
+CJ ENM K-Food & Travel,https://jmp2.uk/stvp-US17000186W
+Christmas Vibes,https://jmp2.uk/stvp-US3600006IN
+CJ ENM K-Reality,https://jmp2.uk/stvp-USBB2900001P9
+Challenge Accepted,https://jmp2.uk/stvp-US2100006EH
+Conan O'Brien TV,https://jmp2.uk/stvp-USBD120001614
+CJ ENM K-POP,https://jmp2.uk/stvp-US39000038W
+Como Dice el Dicho,https://jmp2.uk/stvp-USBD2700004ME
+Cops & Docs,https://jmp2.uk/stvp-GB3700008XB
+Comedy Hub,https://jmp2.uk/stvp-GBBD25000038Y
+Cool Summer Channel,https://jmp2.uk/stvp-GB2500002K0
+Cutlers Court,https://jmp2.uk/stvp-US700020AX
+Dallas Cowboys Cheer,https://jmp2.uk/stvp-USBA300004TE
+Dawson's Creek,https://jmp2.uk/stvp-US4100005NW
+CW Gold,https://jmp2.uk/stvp-US25000063S
+Deal or No Deal US,https://jmp2.uk/stvp-GBBB38000068U
+Donut,https://jmp2.uk/stvp-US17000281T
+Dhar Mann TV,https://jmp2.uk/stvp-US2100005WS
+Drop Dead Diva,https://jmp2.uk/stvp-US36000086E
+Deadly Women: powered by Banijay,https://jmp2.uk/stvp-GB4900001NW
+Dramon,https://jmp2.uk/stvp-USAJ3000002OC
+Def Jam,https://jmp2.uk/stvp-GBBD3000004VR
+ducktv,https://jmp2.uk/stvp-US3400003HI
+Earth Touch,https://jmp2.uk/stvp-GBBD3200001E2
+Emergency 24/7,https://jmp2.uk/stvp-GB270001538
+Entertainment Hub,https://jmp2.uk/stvp-GBBC2300003ZQ
+Dennis and Gnasher,https://jmp2.uk/stvp-GB2400008GK
+Epic Gardening TV,https://jmp2.uk/stvp-US2000017HT
+Escape Perfecto,https://jmp2.uk/stvp-USAJ3504719A
+Fear Zone,https://jmp2.uk/stvp-USBC1300012VK
+Felicity,https://jmp2.uk/stvp-US4100029G5
+Forged In Fire,https://jmp2.uk/stvp-USBD2700014QW
+Field & Stream,https://jmp2.uk/stvp-USBD1200020Y4
+Formula 1 Channel,https://jmp2.uk/stvp-US600011Q2
+get TV,https://jmp2.uk/stvp-USBD1200002PM
+FRANCE 24 FAST,https://jmp2.uk/stvp-GBBD1100002L5
+Graveyard Carz,https://jmp2.uk/stvp-GB4000015BP
+GET Comedy,https://jmp2.uk/stvp-US350000563
+Gotham Comedy Live,https://jmp2.uk/stvp-US4700029QM
+Grizzy and the Lemmings,https://jmp2.uk/stvp-US1000015RF
+Grjngo,https://jmp2.uk/stvp-US44000027B
+Hanukkah Vibes,https://jmp2.uk/stvp-US1400010S0
+Historia,https://jmp2.uk/stvp-US2600019IC
+Island Vibes,https://jmp2.uk/stvp-US1400007V6
+Hunter x Hunter,https://jmp2.uk/stvp-US270000585
+Hollywire,https://jmp2.uk/stvp-USBC2400015DO
+Home Refresh,https://jmp2.uk/stvp-USBC21000142T
+Highway Thru Hell : Powered by Banijay,https://jmp2.uk/stvp-GB500001HY
+Jamie Vardy's Having a Party,https://jmp2.uk/stvp-GB3700013W3
+Kitchen Nightmares,https://jmp2.uk/stvp-USBA3000042O6
+Jack Hanna,https://jmp2.uk/stvp-GBBD50000084W
+Jamie Oliver,https://jmp2.uk/stvp-USBC4400016CL
+Letterman TV,https://jmp2.uk/stvp-US4000004N1
+IRONBOAR,https://jmp2.uk/stvp-USBA300022JX
+JoJo's Bizarre Adventure,https://jmp2.uk/stvp-US27000062U
+Jimmy Fallon TV,https://jmp2.uk/stvp-US3500021O4
+Johnny Test,https://jmp2.uk/stvp-US2000024KD
+JOURNY TV,https://jmp2.uk/stvp-USBB1000003HL
+Life Below Zero,https://jmp2.uk/stvp-US4100033DZ
+Joe Media,https://jmp2.uk/stvp-GB1500005UP
+Metal.Rocks,https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-68e9436dda6bb987138625c7/?X-Plex-Token=9KLQ-85tNAcS-Ga6sTcj
+La Fea Mas Bella,https://jmp2.uk/stvp-US40000683A
+Ketchup Girl Power,https://jmp2.uk/stvp-GB340000289
+Locked Up Abroad,https://jmp2.uk/stvp-US4100035CD
+Let's Make A Deal Classic,https://jmp2.uk/stvp-US7000229B
+Ketchup Junior,https://jmp2.uk/stvp-GB3400003A9
+Mark Rober TV,https://jmp2.uk/stvp-US2000010PO
+Loupe 4K,https://jmp2.uk/stvp-USBB1000002TK
+LooLoo Kids,https://jmp2.uk/stvp-GB430000144
+Mattel Jr.,https://jmp2.uk/stvp-US4500002UB
+MeatEater,https://jmp2.uk/stvp-US21000043S
+MiLB,https://jmp2.uk/stvp-US4100032W9
+MHz Now,https://jmp2.uk/stvp-CAAJ34000158F
+Maya The Bee,https://jmp2.uk/stvp-GB2400013F6
+Nick Pluto TV,https://jmp2.uk/stvp-USBA3000158L
+Masha & the Bear,https://jmp2.uk/stvp-GB22000040Z
+Moonbug,https://jmp2.uk/stvp-USBB11000015Q
+Mountain Men,https://jmp2.uk/stvp-USBD17000051M
+Mr Bean Animated,https://jmp2.uk/stvp-US170002608
+MotoAmerica TV,https://jmp2.uk/stvp-US1000014I6
+MotoGP Channel,https://jmp2.uk/stvp-US3500007C4
+Perform,https://jmp2.uk/stvp-USBB520002604
+Mysteries Xplored,https://jmp2.uk/stvp-USBB5200028MM
+Ocean Vibes,https://jmp2.uk/stvp-US700012OU
+Noovo cinéma,https://jmp2.uk/stvp-CA1400008DK
+Noovo Ça c’est drôle,https://jmp2.uk/stvp-CA1300001DN
+Operation Repo,https://jmp2.uk/stvp-USBC6000219D
+Obsessive Compulsive Cleaners,https://jmp2.uk/stvp-GB1200011U5
+One Championship TV,https://jmp2.uk/stvp-US2600006VY
+Peppa Pig & Friends,https://jmp2.uk/stvp-US4100025G5
+Pac-12 Channel,https://jmp2.uk/stvp-USBA300034DB
+PICK Monkey Rescue,https://jmp2.uk/stvp-GB270001473
+Pluto TV Motor,https://jmp2.uk/stvp-GBAI5000001A
+Plated,https://jmp2.uk/stvp-USBC1300008AZ
