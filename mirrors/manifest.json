@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-06T06:40:22Z",
+  "updated_at_utc": "2026-12-06T20:06:09Z",
   "mirrors": [
     {
       "name": "🍚 饭太硬线路",
@@ -8,8 +8,8 @@
       "source_url": "http://www.饭太硬.net/tv",
       "status": "UPDATED",
       "detail": "Base64 sites~52",
-      "bytes": 18399,
-      "updated_at_utc": "2026-12-06T06:40:20Z"
+      "bytes": 18407,
+      "updated_at_utc": "2026-12-06T20:06:07Z"
     },
     {
       "name": "🐱 肥猫线路",
@@ -19,7 +19,7 @@
       "status": "UPDATED",
       "detail": "AES-CBC sites~41",
       "bytes": 25340,
-      "updated_at_utc": "2026-12-06T06:40:21Z"
+      "updated_at_utc": "2026-12-06T20:06:09Z"
     },
     {
       "name": "🐮 王二小放牛娃",
@@ -29,7 +29,7 @@
       "status": "UPDATED",
       "detail": "JSON sites~98",
       "bytes": 33848,
-      "updated_at_utc": "2026-12-06T06:40:21Z"
+      "updated_at_utc": "2026-12-06T20:06:07Z"
     },
     {
       "name": "🐟 摸鱼儿线路",
@@ -39,7 +39,7 @@
       "status": "UPDATED",
       "detail": "JSON sites~104",
       "bytes": 34922,
-      "updated_at_utc": "2026-12-06T06:40:20Z"
+      "updated_at_utc": "2026-12-06T20:06:06Z"
     },
     {
       "name": "🍃 南风线路",
@@ -49,7 +49,7 @@
       "status": "UPDATED",
       "detail": "AES-CBC sites~100",
       "bytes": 71593,
-      "updated_at_utc": "2026-12-06T06:40:20Z"
+      "updated_at_utc": "2026-12-06T20:06:07Z"
     }
   ]
 }
