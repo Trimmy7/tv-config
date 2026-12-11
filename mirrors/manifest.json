@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-10T13:48:42Z",
+  "updated_at_utc": "2026-12-11T09:00:45Z",
   "mirrors": [
     {
       "name": "🍚 饭太硬线路",
@@ -9,17 +9,17 @@
       "status": "UPDATED",
       "detail": "Base64 sites~52",
       "bytes": 18407,
-      "updated_at_utc": "2026-12-10T13:48:40Z"
+      "updated_at_utc": "2026-12-11T09:00:19Z"
     },
     {
       "name": "🐱 肥猫线路",
       "mirror_file": "feimao.txt",
       "fixed_url": "https://ghfast.top/https://raw.githubusercontent.com/Trimmy7/tv-config/main/mirrors/feimao.txt",
-      "source_url": "http://肥猫.net/",
-      "status": "UPDATED",
-      "detail": "AES-CBC sites~41",
+      "source_url": null,
+      "status": "KEPT_EXISTING",
+      "detail": "http://肥猫.net/ => NET_ERROR(timed out); http://肥猫.net/tv => NET_ERROR(timed out); http://hello.肥猫.net => NET_ERROR(timed out); http://肥猫.com => HIJACK_OR_DEAD(HTML page returned); http://肥猫.com/ => HI",
       "bytes": 25340,
-      "updated_at_utc": "2026-12-10T13:48:42Z"
+      "updated_at_utc": "2026-12-11T09:00:45Z"
     },
     {
       "name": "🐮 王二小放牛娃",
@@ -29,7 +29,7 @@
       "status": "UPDATED",
       "detail": "JSON sites~97",
       "bytes": 33620,
-      "updated_at_utc": "2026-12-10T13:48:40Z"
+      "updated_at_utc": "2026-12-11T09:00:21Z"
     },
     {
       "name": "🐟 摸鱼儿线路",
@@ -39,7 +39,7 @@
       "status": "UPDATED",
       "detail": "JSON sites~104",
       "bytes": 34922,
-      "updated_at_utc": "2026-12-10T13:48:41Z"
+      "updated_at_utc": "2026-12-11T09:00:21Z"
     },
     {
       "name": "🍃 南风线路",
@@ -49,7 +49,7 @@
       "status": "UPDATED",
       "detail": "AES-CBC sites~100",
       "bytes": 71625,
-      "updated_at_utc": "2026-12-10T13:48:40Z"
+      "updated_at_utc": "2026-12-11T09:00:20Z"
     }
   ]
 }
