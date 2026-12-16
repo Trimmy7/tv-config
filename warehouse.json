@@ -22,11 +22,11 @@
     },
     {
       "name": "🐼 PG/OK综合 (qist)",
-      "url": "https://ghfast.top/https://raw.githubusercontent.com/qist/tvbox/master/jsm.json"
+      "url": "https://cdn.jsdelivr.net/gh/qist/tvbox@master/jsm.json"
     },
     {
       "name": "😎 潇洒线路",
-      "url": "https://ghfast.top/https://raw.githubusercontent.com/qist/tvbox/master/xiaosa/api.json"
+      "url": "https://qist.wyfc.qzz.io/xiaosa/api.json"
     },
     {
       "name": "🍃 南风线路",
@@ -34,7 +34,7 @@
     },
     {
       "name": "🌸 香雅情线路",
-      "url": "https://ghfast.top/https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQTVBox.json"
+      "url": "https://cdn.jsdelivr.net/gh/xyq254245/xyqonlinerule@main/XYQTVBox.json"
     },
     {
       "name": "⚡ 自建秒播源 (jsDelivr CDN备用)",
