@@ -3561,8 +3561,14 @@ https://stream.ads.ottera.tv/playlist.m3u8?network_id=16714&avod=1&coppa=0&td=6&
 https://linear-1275.frequency.stream/dist/lg-us/1275/hls/master/playlist.m3u8?aws.brightLineAdSignalingEnabled=true
 #EXTINF:-1 group-title="欧美电影剧集",Chicago Med
 https://jmp2.uk/stvp-US3000017V6
+#EXTINF:-1 group-title="欧美电影剧集",Chicago Med
+https://d4whmvwm0rdvi.cloudfront.net/10007/99951610/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99951610&ads.xumo_streamId=99951610&ads.channelId=99951610&ads.asnw=169843&ads.afid=481420759&ads.sfid=24767599&ads.csid=xumo_web_NBCUChicagoMed_ssai_cro&ads._fw_coppa=0&ads.xumo_contentId=4517&ads.xumo_contentName=NBCUChicagoMed&ads.xumo_providerId=4517&ads.xumo_providerName=NBCUChicagoMed&ads.caid=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_did=a5e3cca2-0613-4544-bef5-ec674fd9766b&ads._fw_vcid2=512116:a5e3cca2-0613-4544-bef5-ec674fd9766b&ads._fw_app_bundle=&ads._fw_app_store_url=&ads._fw_deviceMake=&ads._fw_device_model=&ads._fw_deviceType=3-Connected_TV&ads.appVersion=1.0.0&ads._fw_ifa_type=&ads.appName=XumoPlay&ads._fw_content_category=&ads._fw_content_genre=&ads._fw_content_language=en&ads._fw_content_rating=
 #EXTINF:-1 group-title="欧美电影剧集",Porchlight
 https://jmp2.uk/stvp-USBA300035FV
+#EXTINF:-1 group-title="欧美电影剧集",Porchlight
+https://dbrb49pjoymg4.cloudfront.net/10001/99991131/hls/playlist.m3u8?ads.xumo_channelId=99991131&ads._fw_ifa_type=&ads._fw_did=42a9795a-ffb9-4b61-a0ee-3b85eb5ad6c7&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads.asnw=&ads.caid=CircleMediaTV&ads.csid=xumo_web_CircleMediaTV_ssai&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_coppa=0&ads.genre=Western,EW,Entertainment,GV,Drama,GD,Movie,Movies,FF&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_genre=Western,EW,Entertainment,GV,Drama,GD,Movie,Movies,FF&ads._fw_content_rating=&ads.xumo_contentId=2046&ads.xumo_contentName=CircleMediaTV&ads.xumo_providerId=2046&ads.xumo_providerName=CircleMediaTV&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.channelId=99991131&ads.xumo_platform=web&ads.site_id=&ads.appName=xumo&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=
+#EXTINF:-1 group-title="欧美电影剧集",Porchlight
+https://jmp2.uk/stvp-CABB19000010Y
 #EXTINF:-1 group-title="欧美纪录探索",Fox Soul
 https://jmp2.uk/stvp-USBA300032J7
 #EXTINF:-1 group-title="欧美纪录探索",Fox Soul
@@ -5177,6 +5183,8 @@ https://jmp2.uk/plu-6a9741eb6d62a56d3b0df487.m3u8
 https://jmp2.uk/plu-6ad12ef43c78e938a8b344a1.m3u8
 #EXTINF:-1 group-title="欧美体育",Rick Shiels Golf TV
 https://jmp2.uk/stvp-US4100032SP
+#EXTINF:-1 group-title="欧美体育",Rick Shiels Golf TV
+https://jmp2.uk/stvp-CA4100009B0
 #EXTINF:-1 group-title="欧美体育",Scottish Professional Football League
 https://jmp2.uk/stvp-GB3600006ZA
 #EXTINF:-1 group-title="欧美娱乐少儿音乐",Nicktoons
@@ -5446,7 +5454,7 @@ https://jmp2.uk/stvp-USBD3500024YB
 #EXTINF:-1 group-title="欧美娱乐少儿音乐",Qello Concerts by Stingray
 https://jmp2.uk/stvp-CA400004SM
 #EXTINF:-1 group-title="欧美娱乐少儿音乐",Qello Concerts by Stingray
-https://lotus.stingray.com/ads/qello-qello001-montreal/lgchannels/master.m3u8
+https://d1bl6tskrpq9ze.cloudfront.net/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99984095&ads.xumo_streamId=99984095&ads.channelId=99984095&ads.ad_tag_id=183415&ads.csid=lgchannels_uk_stingrayqello_ssai&ads.channelName=Stingray&ads.xumo_contentName=Stingray&ads.xumo_contentId=187&ads.xumo_providerName=Stingray&ads.xumo_providerId=187&ads.content_category=IAB1-6&ads.content_genre=Entertainment%2CMusic%2CGV&ads.content_language=en&ads.content_rating=tv-g&ads.coppa=0&ads.livestream=0&ads.prodq=1&aws.brightLineAdSignalingEnabled=true
 #EXTINF:-1 group-title="欧美娱乐少儿音乐",Metaleitor TV
 https://vs20.live.opencaster.com/metaleitortv_423d3342/index.m3u8
 #EXTINF:-1 group-title="欧美娱乐少儿音乐",Retromusica Television
@@ -5580,9 +5588,9 @@ http://92.114.85.87:8018/play/a00k/index.m3u8
 #EXTINF:-1 group-title="欧美娱乐少儿音乐",Stingray Cityscapes
 https://jmp2.uk/rok-73991aa61267bcc005a855c7b6303afc.m3u8
 #EXTINF:-1 group-title="欧美娱乐少儿音乐",Stingray Cityscapes
-https://lotus.stingray.com/ads/cityscapes-401ads-montreal/lgchannels/master.m3u8
-#EXTINF:-1 group-title="欧美娱乐少儿音乐",Stingray Cityscapes
 https://d1bl6tskrpq9ze.cloudfront.net/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99984098&ads.xumo_streamId=99984098&ads.channelId=99984098&ads.ad_tag_id=183416&ads.csid=lgchannels_uk_stingraycityscapes_ssai&ads.channelName=StingrayCityscapes&ads.xumo_contentName=StingrayCityscapes&ads.xumo_contentId=4246&ads.xumo_providerName=StingrayCityscapes&ads.xumo_providerId=4246&ads.content_category=IAB1-6&ads.content_genre=Entertainment%2CMusic%2CGV&ads.content_language=en&ads.content_rating=tv-pg&ads.coppa=0&ads.livestream=0&ads.prodq=1&aws.brightLineAdSignalingEnabled=true
+#EXTINF:-1 group-title="欧美娱乐少儿音乐",Stingray Cityscapes
+https://lotus.stingray.com/ads/cityscapes-401ads-montreal/lgchannels/master.m3u8
 #EXTINF:-1 group-title="欧美娱乐少儿音乐",Euro Indie Music Chart TV
 http://178.33.224.197:1935/euroindiemusic/euroindiemusic/playlist.m3u8
 #EXTINF:-1 group-title="欧美娱乐少儿音乐",Traditional TV
@@ -7880,9 +7888,9 @@ https://jmp2.uk/rok-842a871b7e9a7817c72209b689e43254.m3u8
 #EXTINF:-1 group-title="欧美娱乐少儿音乐",EarthDay 365
 https://jmp2.uk/rok-0a4f2ecbb9d3f127aa5fc5f31be22842.m3u8
 #EXTINF:-1 group-title="欧美娱乐少儿音乐",EarthDay 365
-https://lotus.stingray.com/ads/earthday-earth001-montreal/lgchannels/master.m3u8
-#EXTINF:-1 group-title="欧美娱乐少儿音乐",EarthDay 365
 https://d1bl6tskrpq9ze.cloudfront.net/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99984038&ads.xumo_streamId=99984038&ads.channelId=99984038&ads.ad_tag_id=120197&ads.csid=lgchannels_uk_earthday365_ssai&ads.channelName=StingrayEarthDay365&ads.xumo_contentName=StingrayEarthDay365&ads.xumo_contentId=4241&ads.xumo_providerName=StingrayEarthDay365&ads.xumo_providerId=4241&ads.content_category=IAB1-6&ads.content_genre=Entertainment%2CDocumentary%2CGV%2CDO&ads.content_language=en&ads.content_rating=tv-g&ads.coppa=0&ads.livestream=0&ads.prodq=1&aws.brightLineAdSignalingEnabled=true
+#EXTINF:-1 group-title="欧美娱乐少儿音乐",EarthDay 365
+https://lotus.stingray.com/ads/earthday-earth001-montreal/lgchannels/master.m3u8
 #EXTINF:-1 group-title="欧美娱乐少儿音乐",LaMúsica TV
 https://jmp2.uk/rok-17ee6c346f0888dbb217971516686d56.m3u8
 #EXTINF:-1 group-title="欧美娱乐少儿音乐",Barça 24H
@@ -9848,7 +9856,7 @@ https://jmp2.uk/stvp-USBD3500011J3
 #EXTINF:-1 group-title="欧美娱乐少儿音乐",Stingray Easy Listening
 https://jmp2.uk/stvp-CABD1200030YP
 #EXTINF:-1 group-title="欧美娱乐少儿音乐",Stingray Easy Listening
-https://lotus.stingray.com/ads/ose-137ads-montreal/lgchannels/master.m3u8
+https://d1bl6tskrpq9ze.cloudfront.net/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99984046&ads.xumo_streamId=99984046&ads.channelId=99984046&ads.ad_tag_id=134050&ads.csid=lgchannels_uk_stingrayeasylistening_ssai&ads.channelName=StingrayEasyListeningEU&ads.xumo_contentName=StingrayEasyListeningEU&ads.xumo_contentId=3746&ads.xumo_providerName=StingrayEasyListeningEU&ads.xumo_providerId=3746&ads.content_category=IAB1-6&ads.content_genre=Entertainment%2CMusic%2CGV&ads.content_language=en&ads.content_rating=tv-pg&ads.coppa=0&ads.livestream=0&ads.prodq=1&aws.brightLineAdSignalingEnabled=true
 #EXTINF:-1 group-title="欧美娱乐少儿音乐",SuperToons TV
 https://jmp2.uk/stvp-GBBD5100001HL
 #EXTINF:-1 group-title="欧美娱乐少儿音乐",Tattoo Fixers
