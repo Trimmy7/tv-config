@@ -5304,3 +5304,4 @@ Bargain Hunt,https://jmp2.uk/rok-95f8b0c975d1ed29578b6d499928cbd1.m3u8
 Architectural Digest,https://jmp2.uk/stvp-CABC5200009HX
 Ligue 1 TV,https://jmp2.uk/stvp-GB3600005G0
 F is for Family,https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-6b18ea6265d0dd4bd8e349f1/?X-Plex-Token=RcVB15Q5GcsM19SaSxxn
+F is for Family,https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-6b18ea6265d0dd4bd8e349f1/?X-Plex-Token=RcVB15Q5GcsM19SaSxxn
