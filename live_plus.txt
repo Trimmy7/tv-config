@@ -5330,3 +5330,4 @@ F is for Family,https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95
 F is for Family,https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-6b18ea6265d0dd4bd8e349f1/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8
 John Wick,https://amg00353-amg00353c86-lg-us-11538.playouts.now.amagi.tv/ts-us-e2-n1/playlist/amg00353-lionsgatetvfast-thehungergames-lgus/playlist.m3u8
 People's Court,https://amg00497-amg00497c48-amgplt0023.playout.now3.amagi.tv/ts-us-w2-n2/playlist/amg00497-amg00497c48-amgplt0023/playlist.m3u8?coppa=0&network_name=LG+Electronics+USA+Inc
+Xtreme Outdoor,https://jmp2.uk/stvp-CA470001245
