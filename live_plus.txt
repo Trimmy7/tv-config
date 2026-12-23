@@ -5335,3 +5335,5 @@ Xtreme Outdoor,https://jmp2.uk/stvp-CA470001245
 Xtreme Outdoor,https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-69b16bdf9ce2ee93be911d41/?X-Plex-Token=2d1sqMXsuJANVusuDsQz
 Xtreme Outdoor,https://fb6ae464.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctY2FfWHRyZW1lT3V0ZG9vcklOVExfSExT/playlist.m3u8
 GREAT Comedy,https://jmp2.uk/rok-efdf5e2effd5aa4cee1792593d9cc629.m3u8
+GREAT Comedy,https://45ae4dad44a34d21abd36eaf27eb7590.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/Linear-1648-GREAT-COMEDY-LG_US/playlist.m3u8
+GREAT Comedy,https://2343c7b5bd9b4005b375994e614bbbf1.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/Linear-1648-GREAT-COMEDY-LG_CA/playlist.m3u8
