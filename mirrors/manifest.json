@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-25T05:14:02Z",
+  "updated_at_utc": "2026-12-25T13:21:40Z",
   "mirrors": [
     {
       "name": "🍚 饭太硬线路",
@@ -9,7 +9,7 @@
       "status": "UPDATED",
       "detail": "Base64 sites~52",
       "bytes": 18371,
-      "updated_at_utc": "2026-12-25T05:14:02Z"
+      "updated_at_utc": "2026-12-25T13:21:39Z"
     },
     {
       "name": "🐱 肥猫线路",
@@ -19,7 +19,7 @@
       "status": "UPDATED",
       "detail": "JSON sites~43",
       "bytes": 19126,
-      "updated_at_utc": "2026-12-25T05:14:01Z"
+      "updated_at_utc": "2026-12-25T13:21:38Z"
     },
     {
       "name": "🐮 王二小放牛娃",
@@ -29,7 +29,7 @@
       "status": "UPDATED",
       "detail": "JSON sites~99",
       "bytes": 34070,
-      "updated_at_utc": "2026-12-25T05:14:02Z"
+      "updated_at_utc": "2026-12-25T13:21:40Z"
     },
     {
       "name": "🐟 摸鱼儿线路",
@@ -39,7 +39,7 @@
       "status": "UPDATED",
       "detail": "JSON sites~101",
       "bytes": 34071,
-      "updated_at_utc": "2026-12-25T05:14:01Z"
+      "updated_at_utc": "2026-12-25T13:21:39Z"
     },
     {
       "name": "🍃 南风线路",
@@ -49,7 +49,7 @@
       "status": "UPDATED",
       "detail": "AES-CBC sites~101",
       "bytes": 72105,
-      "updated_at_utc": "2026-12-25T05:14:02Z"
+      "updated_at_utc": "2026-12-25T13:21:38Z"
     }
   ]
 }
