@@ -2503,32 +2503,72 @@ https://amg00217-newsmax-amg00217c3-lg-us-4270.playouts.now.amagi.tv/playlist/am
 https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-62ab93e1746f38834a14c316/?X-Plex-Token=vxsRN_3wD2ziKQvBQ5Vk
 #EXTINF:-1 group-title="欧美新闻财经",FOX LOCAL Phoenix
 https://jmp2.uk/stvp-USBD45000096U
+#EXTINF:-1 group-title="欧美新闻财经",FOX LOCAL Phoenix
+https://dbrb49pjoymg4.cloudfront.net/10001/99951419/hls/playlist.m3u8?includeAssetTags=true&ads.xumo_channelId=99951419&ads.xumo_streamId=99951419&ads.channelId=99951419&ads.channelName=FoxPhoenix&ads.caid=FoxPhoenix&ads.csid=xumo_web_FoxPhoenix_ssai&ads.genre=News,N,DN,Weather,Local,LocalNews,News-Local&ads._fw_content_genre=News,N,DN,Weather,Local,LocalNews,News-Local&ads._fw_coppa=0&ads.xumo_contentId=4154&ads.xumo_contentName=FoxPhoenix&ads.xumo_providerId=4154&ads.xumo_providerName=FoxPhoenix&ads.asnw=&ads.xumo_channelName=FoxPhoenix&ads._fw_h_x_country=US&ads._fw_ifa_type=&ads._fw_did=237d7de0-5e7c-4529-b9c9-61e40fe1740e&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.xumo_platform=web&ads.site_id=&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads.appName=xumo
 #EXTINF:-1 group-title="欧美新闻财经",FOX LOCAL San Francisco
 https://jmp2.uk/stvp-USBD2700019N0
+#EXTINF:-1 group-title="欧美新闻财经",FOX LOCAL San Francisco
+https://dbrb49pjoymg4.cloudfront.net/10001/99951422/hls/playlist.m3u8?includeAssetTags=true&ads.xumo_channelId=99951422&ads.xumo_streamId=99951422&ads.channelId=99951422&ads.channelName=FoxSanFrancisco&ads.caid=FoxSanFrancisco&ads.csid=xumo_web_FoxSanFrancisco_ssai&ads.genre=News,N,DN,Weather,Local,LocalNews,News-Local&ads._fw_content_genre=News,N,DN,Weather,Local,LocalNews,News-Local&ads._fw_coppa=0&ads.xumo_contentId=4157&ads.xumo_contentName=FoxSanFrancisco&ads.xumo_providerId=4157&ads.xumo_providerName=FoxSanFrancisco&ads.asnw=&ads.xumo_channelName=FoxSanFrancisco&ads._fw_h_x_country=US&ads._fw_ifa_type=&ads._fw_did=2e49df7a-667e-4a04-b2db-1b990fe66295&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.xumo_platform=web&ads.site_id=&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads.appName=xumo
 #EXTINF:-1 group-title="欧美新闻财经",WFTV Orlando
 https://jmp2.uk/stvp-USBC1000014RN
+#EXTINF:-1 group-title="欧美新闻财经",WFTV Orlando
+https://dbrb49pjoymg4.cloudfront.net/10001/9995107/hls/playlist.m3u8?ads.xumo_channelId=9995107&ads._fw_ifa_type=&ads._fw_did=acca3e09-9702-4ca4-9a1f-a29f8dc39ef0&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads.asnw=&ads.caid=CoxWFTV&ads.csid=xumo_web_CoxWFTV_ssai&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_coppa=0&ads.genre=&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_genre=&ads._fw_content_rating=&ads.xumo_contentId=3446&ads.xumo_contentName=CoxWFTV&ads.xumo_providerId=3446&ads.xumo_providerName=CoxWFTV&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.channelId=9995107&ads.xumo_platform=web&ads.site_id=&ads.appName=xumo&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=
 #EXTINF:-1 group-title="欧美新闻财经",FOX LOCAL Philadelphia
 https://jmp2.uk/stvp-USBD2700021HP
+#EXTINF:-1 group-title="欧美新闻财经",FOX LOCAL Philadelphia
+https://dbrb49pjoymg4.cloudfront.net/10001/99951424/hls/playlist.m3u8?includeAssetTags=true&ads.xumo_channelId=99951424&ads.xumo_streamId=99951424&ads.channelId=99951424&ads.channelName=FoxPhiladelphia&ads.caid=FoxPhiladelphia&ads.csid=xumo_web_FoxPhiladelphia_ssai&ads.genre=News,N,DN,Weather,Local,LocalNews,News-Local&ads._fw_content_genre=News,N,DN,Weather,Local,LocalNews,News-Local&ads._fw_coppa=0&ads.xumo_contentId=4159&ads.xumo_contentName=FoxPhiladelphia&ads.xumo_providerId=4159&ads.xumo_providerName=FoxPhiladelphia&ads.asnw=&ads.xumo_channelName=FoxPhiladelphia&ads._fw_h_x_country=US&ads._fw_ifa_type=&ads._fw_did=47498411-10e7-402d-957f-1d1f3a3b483e&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.xumo_platform=web&ads.site_id=&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads.appName=xumo
 #EXTINF:-1 group-title="欧美新闻财经",Boston 25
 https://jmp2.uk/stvp-USBC39000078O
+#EXTINF:-1 group-title="欧美新闻财经",Boston 25
+https://dbrb49pjoymg4.cloudfront.net/10001/9995108/hls/playlist.m3u8?ads.xumo_channelId=9995108&ads._fw_ifa_type=&ads._fw_did=09c7f3b1-b023-4878-b3f0-b68d9670125b&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads.asnw=&ads.caid=CoxWFXT&ads.csid=xumo_web_CoxWFXT_ssai&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_coppa=0&ads.genre=&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_genre=&ads._fw_content_rating=&ads.xumo_contentId=3447&ads.xumo_contentName=CoxWFXT&ads.xumo_providerId=3447&ads.xumo_providerName=CoxWFXT&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.channelId=9995108&ads.xumo_platform=web&ads.site_id=&ads.appName=xumo&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=
 #EXTINF:-1 group-title="欧美新闻财经",FOX LOCAL Detroit
 https://jmp2.uk/stvp-USBD4500008KW
+#EXTINF:-1 group-title="欧美新闻财经",FOX LOCAL Detroit
+https://dbrb49pjoymg4.cloudfront.net/10001/99951421/hls/playlist.m3u8?includeAssetTags=true&ads.xumo_channelId=99951421&ads.xumo_streamId=99951421&ads.channelId=99951421&ads.channelName=FoxDetroit&ads.caid=FoxDetroit&ads.csid=xumo_web_FoxDetroit_ssai&ads.genre=News,N,DN,Weather,Local,LocalNews,News-Local&ads._fw_content_genre=News,N,DN,Weather,Local,LocalNews,News-Local&ads._fw_coppa=0&ads.xumo_contentId=4156&ads.xumo_contentName=FoxDetroit&ads.xumo_providerId=4156&ads.xumo_providerName=FoxDetroit&ads.asnw=&ads.xumo_channelName=FoxDetroit&ads._fw_h_x_country=US&ads._fw_ifa_type=&ads._fw_did=26ba47ca-1e7b-4de2-b7ae-73cd12d2e126&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.xumo_platform=web&ads.site_id=&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads.appName=xumo
 #EXTINF:-1 group-title="欧美新闻财经",NBC Bay Area News
 https://jmp2.uk/stvp-USBC3200005A0
+#EXTINF:-1 group-title="欧美新闻财经",NBC Bay Area News
+https://d4whmvwm0rdvi.cloudfront.net/10007/99951162/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99951162&ads.xumo_streamId=99951162&ads.channelId=99951162&ads.asnw=169843&ads.afid=348208856&ads.sfid=17135549&ads.csid=xumo_web_NBCNBA_ssai_cro&ads._fw_coppa=0&ads.xumo_contentId=3822&ads.xumo_contentName=NBCNBA&ads.xumo_providerId=3822&ads.xumo_providerName=NBCNBA&ads.caid=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_did=23d2f251-0fd9-466e-943f-5d7194c3f949&ads._fw_vcid2=512116:23d2f251-0fd9-466e-943f-5d7194c3f949&ads._fw_app_bundle=&ads._fw_app_store_url=&ads._fw_deviceMake=&ads._fw_device_model=&ads._fw_deviceType=3-Connected_TV&ads.appVersion=1.0.0&ads._fw_ifa_type=&ads.appName=XumoPlay&ads._fw_content_category=&ads._fw_content_genre=&ads._fw_content_language=en&ads._fw_content_rating=
 #EXTINF:-1 group-title="欧美新闻财经",FOX LOCAL New York
 https://jmp2.uk/stvp-USBD2700009DK
+#EXTINF:-1 group-title="欧美新闻财经",FOX LOCAL New York
+https://dbrb49pjoymg4.cloudfront.net/10001/99951427/hls/playlist.m3u8?includeAssetTags=true&ads.xumo_channelId=99951427&ads.xumo_streamId=99951427&ads.channelId=99951427&ads.channelName=FoxNewYork&ads.caid=FoxNewYork&ads.csid=xumo_web_FoxNewYork_ssai&ads.genre=News,N,DN,Weather,Local,LocalNews,News-Local&ads._fw_content_genre=News,N,DN,Weather,Local,LocalNews,News-Local&ads._fw_coppa=0&ads.xumo_contentId=4162&ads.xumo_contentName=FoxNewYork&ads.xumo_providerId=4162&ads.xumo_providerName=FoxNewYork&ads.asnw=&ads.xumo_channelName=FoxNewYork&ads._fw_h_x_country=US&ads._fw_ifa_type=&ads._fw_did=40a2ff5f-03ad-40aa-9ab3-7cffa64a0eec&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.xumo_platform=web&ads.site_id=&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads.appName=xumo
 #EXTINF:-1 group-title="欧美新闻财经",WSB Atlanta
 https://jmp2.uk/stvp-USBC1000013YH
+#EXTINF:-1 group-title="欧美新闻财经",WSB Atlanta
+https://dtqutq7lmcchv.cloudfront.net/10001/99991690/hls/playlist.m3u8?ads.xumo_channelId=99991690&ads._fw_ifa_type=&ads._fw_did=f831d311-5df8-4833-a65a-cd0f7ec73a59&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads.asnw=&ads.caid=CoxWSB&ads.csid=xumo_web_CoxWSB_ssai&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_coppa=0&ads.genre=&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_genre=&ads._fw_content_rating=&ads.xumo_contentId=3452&ads.xumo_contentName=CoxWSB&ads.xumo_providerId=3452&ads.xumo_providerName=CoxWSB&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.channelId=99991690&ads.xumo_platform=web&ads.site_id=&ads.appName=xumo&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=
 #EXTINF:-1 group-title="欧美新闻财经",FOX LOCAL Seattle
 https://jmp2.uk/stvp-USBD450000577
+#EXTINF:-1 group-title="欧美新闻财经",FOX LOCAL Seattle
+https://dbrb49pjoymg4.cloudfront.net/10001/99951417/hls/playlist.m3u8?includeAssetTags=true&ads.xumo_channelId=99951417&ads.xumo_streamId=99951417&ads.channelId=99951417&ads.channelName=FoxSeattle&ads.caid=FoxSeattle&ads.csid=xumo_web_FoxSeattle_ssai&ads.genre=News,N,DN,Weather,Local,LocalNews,News-Local&ads._fw_content_genre=News,N,DN,Weather,Local,LocalNews,News-Local&ads._fw_coppa=0&ads.xumo_contentId=4151&ads.xumo_contentName=FoxSeattle&ads.xumo_providerId=4151&ads.xumo_providerName=FoxSeattle&ads.asnw=&ads.xumo_channelName=FoxSeattle&ads._fw_h_x_country=US&ads._fw_ifa_type=&ads._fw_did=c5bd610f-8599-470f-ae00-22f43d291031&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.xumo_platform=web&ads.site_id=&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads.appName=xumo
 #EXTINF:-1 group-title="欧美新闻财经",FOX LOCAL Chicago
 https://jmp2.uk/stvp-USBD3300002A3
+#EXTINF:-1 group-title="欧美新闻财经",FOX LOCAL Chicago
+https://dbrb49pjoymg4.cloudfront.net/10001/99951415/hls/playlist.m3u8?includeAssetTags=true&ads.xumo_channelId=99951415&ads.xumo_streamId=99951415&ads.channelId=99951415&ads.channelName=FoxChicago&ads.caid=FoxChicago&ads.csid=xumo_web_FoxChicago_ssai&ads.genre=News,N,DN,Weather,Local,LocalNews,News-Local&ads._fw_content_genre=News,N,DN,Weather,Local,LocalNews,News-Local&ads._fw_coppa=0&ads.xumo_contentId=4149&ads.xumo_contentName=FoxChicago&ads.xumo_providerId=4149&ads.xumo_providerName=FoxChicago&ads.asnw=&ads.xumo_channelName=FoxChicago&ads._fw_h_x_country=US&ads._fw_ifa_type=&ads._fw_did=a65717a4-ac9f-49a1-8596-22afccd430a4&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.xumo_platform=web&ads.site_id=&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads.appName=xumo
 #EXTINF:-1 group-title="欧美新闻财经",FOX LOCAL Milwaukee
 https://jmp2.uk/stvp-USBD45000071K
+#EXTINF:-1 group-title="欧美新闻财经",FOX LOCAL Milwaukee
+https://dbrb49pjoymg4.cloudfront.net/10001/99951429/hls/playlist.m3u8?includeAssetTags=true&ads.xumo_channelId=99951429&ads.xumo_streamId=99951429&ads.channelId=99951429&ads.channelName=FoxMilwaukee&ads.caid=FoxMilwaukee&ads.csid=xumo_web_FoxMilwaukee_ssai&ads.genre=Entertainment&ads._fw_content_genre=Entertainment&ads._fw_coppa=0&ads.xumo_contentId=4164&ads.xumo_contentName=FoxMilwaukee&ads.xumo_providerId=4164&ads.xumo_providerName=FoxMilwaukee&ads.asnw=&ads.xumo_channelName=FoxMilwaukee&ads._fw_h_x_country=US&ads._fw_ifa_type=&ads._fw_did=d9ea7806-eafe-41d9-bc1e-7d29401a29be&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.xumo_platform=web&ads.site_id=&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads.appName=xumo
 #EXTINF:-1 group-title="欧美新闻财经",FOX LOCAL Houston
 https://jmp2.uk/stvp-USBD2700008BI
+#EXTINF:-1 group-title="欧美新闻财经",FOX LOCAL Houston
+https://dbrb49pjoymg4.cloudfront.net/10001/99951423/hls/playlist.m3u8?includeAssetTags=true&ads.xumo_channelId=99951423&ads.xumo_streamId=99951423&ads.channelId=99951423&ads.channelName=FoxHouston&ads.caid=FoxHouston&ads.csid=xumo_web_FoxHouston_ssai&ads.genre=News,N,DN,Weather,Local,LocalNews,News-Local&ads._fw_content_genre=News,N,DN,Weather,Local,LocalNews,News-Local&ads._fw_coppa=0&ads.xumo_contentId=4158&ads.xumo_contentName=FoxHouston&ads.xumo_providerId=4158&ads.xumo_providerName=FoxHouston&ads.asnw=&ads.xumo_channelName=FoxHouston&ads._fw_h_x_country=US&ads._fw_ifa_type=&ads._fw_did=dd67754d-0900-4f6b-83a0-9ffc8995bc99&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.xumo_platform=web&ads.site_id=&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads.appName=xumo
 #EXTINF:-1 group-title="欧美新闻财经",FOX LOCAL Dallas-Fort Worth
 https://jmp2.uk/stvp-USBD1200013ET
+#EXTINF:-1 group-title="欧美新闻财经",FOX LOCAL Dallas-Fort Worth
+https://dbrb49pjoymg4.cloudfront.net/10001/99951418/hls/playlist.m3u8?includeAssetTags=true&ads.xumo_channelId=99951418&ads.xumo_streamId=99951418&ads.channelId=99951418&ads.channelName=FoxDallasFortWorth&ads.caid=FoxDallasFortWorth&ads.csid=xumo_web_FoxDallasFortWorth_ssai&ads.genre=News,N,DN,Weather,Local,LocalNews,News-Local&ads._fw_content_genre=News,N,DN,Weather,Local,LocalNews,News-Local&ads._fw_coppa=0&ads.xumo_contentId=4152&ads.xumo_contentName=FoxDallasFortWorth&ads.xumo_providerId=4152&ads.xumo_providerName=FoxDallasFortWorth&ads.asnw=&ads.xumo_channelName=FoxDallasFortWorth&ads._fw_h_x_country=US&ads._fw_ifa_type=&ads._fw_did=6337d0a1-e20a-44bb-89c8-743912a51b70&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.xumo_platform=web&ads.site_id=&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads.appName=xumo
+#EXTINF:-1 group-title="欧美新闻财经",9NEWS
+https://jmp2.uk/stvp-USBD42000020Q
+#EXTINF:-1 group-title="欧美新闻财经",ABC6 News Columbus
+https://jmp2.uk/stvp-USBD42000221D
+#EXTINF:-1 group-title="欧美新闻财经",25 News KXXV / KRHD
+https://jmp2.uk/stvp-US200073JF
+#EXTINF:-1 group-title="欧美新闻财经",13 News Now
+https://jmp2.uk/stvp-US17000141O
+#EXTINF:-1 group-title="欧美新闻财经",12NEWS
+https://jmp2.uk/stvp-USBD4200006QZ
+#EXTINF:-1 group-title="欧美新闻财经",24/7 Now News Dayton
+https://jmp2.uk/stvp-US2400003DG
 #EXTINF:-1 group-title="欧美电影剧集",Mr Bean Live Action
 https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-671a924b79fce6628115432c/?X-Plex-Token=vxsRN_3wD2ziKQvBQ5Vk
 #EXTINF:-1 group-title="欧美电影剧集",Mr Bean Live Action
@@ -10803,3 +10843,37 @@ https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-66173ae27105
 https://jmp2.uk/plu-6368e15a51e9560007c592ed.m3u8
 #EXTINF:-1 group-title="欧美娱乐少儿音乐",OUTflix Proud
 https://jmp2.uk/stvp-CA800002TN
+#EXTINF:-1 group-title="欧美娱乐少儿音乐",ABC10
+https://jmp2.uk/stvp-US1400002J8
+#EXTINF:-1 group-title="欧美娱乐少儿音乐",ABC7 Bay Area
+https://jmp2.uk/stvp-USBC4400010RH
+#EXTINF:-1 group-title="欧美娱乐少儿音乐",13 On Your Side
+https://jmp2.uk/stvp-US1700007WX
+#EXTINF:-1 group-title="欧美娱乐少儿音乐",ABC15 Arizona
+https://jmp2.uk/stvp-USBC600016FD
+#EXTINF:-1 group-title="欧美娱乐少儿音乐",ABC30 Central CA
+https://jmp2.uk/stvp-USBD250001581
+#EXTINF:-1 group-title="欧美娱乐少儿音乐",5 On Your Side
+https://jmp2.uk/stvp-USBD4200013QY
+#EXTINF:-1 group-title="欧美娱乐少儿音乐",10TV
+https://jmp2.uk/stvp-US3900002Q7
+#EXTINF:-1 group-title="欧美娱乐少儿音乐",11ALIVE
+https://jmp2.uk/stvp-USBD3300003ZH
+#EXTINF:-1 group-title="欧美娱乐少儿音乐",10 TAMPA BAY
+https://jmp2.uk/stvp-USBD4200005LE
+#EXTINF:-1 group-title="欧美娱乐少儿音乐",13 WTHR
+https://jmp2.uk/stvp-USBD420001406
+#EXTINF:-1 group-title="欧美娱乐少儿音乐",ABC11 North Carolina
+https://jmp2.uk/stvp-USBD2500014ON
+#EXTINF:-1 group-title="欧美娱乐少儿音乐",6abc Philadelphia
+https://jmp2.uk/stvp-USBD3000200T
+#EXTINF:-1 group-title="欧美娱乐少儿音乐",ABC7 Chicago
+https://jmp2.uk/stvp-USBD300019RE
+#EXTINF:-1 group-title="欧美娱乐少儿音乐",ABC13 Houston
+https://jmp2.uk/stvp-USBC4400009WT
+#EXTINF:-1 group-title="欧美娱乐少儿音乐",ABC7 WWSB
+https://jmp2.uk/stvp-USBC600020KB
+#EXTINF:-1 group-title="欧美娱乐少儿音乐",ABC7 Los Angeles
+https://jmp2.uk/stvp-USBD300018E4
+#EXTINF:-1 group-title="欧美娱乐少儿音乐",ABC7 New York
+https://jmp2.uk/stvp-USBD300017KE
