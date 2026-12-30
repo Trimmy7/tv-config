@@ -2569,6 +2569,18 @@ https://jmp2.uk/stvp-US17000141O
 https://jmp2.uk/stvp-USBD4200006QZ
 #EXTINF:-1 group-title="欧美新闻财经",24/7 Now News Dayton
 https://jmp2.uk/stvp-US2400003DG
+#EXTINF:-1 group-title="欧美新闻财经",Hawaii News Now
+https://jmp2.uk/stvp-USBC21000192C
+#EXTINF:-1 group-title="欧美新闻财经",First Coast News
+https://jmp2.uk/stvp-US1700006DM
+#EXTINF:-1 group-title="欧美新闻财经",Idaho News 6 Boise
+https://jmp2.uk/stvp-US200071IU
+#EXTINF:-1 group-title="欧美新闻财经",FOX 47 News Lansing
+https://jmp2.uk/stvp-US200066WD
+#EXTINF:-1 group-title="欧美新闻财经",KATC News Acadiana
+https://jmp2.uk/stvp-US410000824
+#EXTINF:-1 group-title="欧美新闻财经",CBS2 News Salt Lake
+https://jmp2.uk/stvp-USBD5100001W6
 #EXTINF:-1 group-title="欧美电影剧集",Mr Bean Live Action
 https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-671a924b79fce6628115432c/?X-Plex-Token=vxsRN_3wD2ziKQvBQ5Vk
 #EXTINF:-1 group-title="欧美电影剧集",Mr Bean Live Action
@@ -5375,6 +5387,8 @@ https://amg12058-amg12058c2-amgplt0024.playout.now3.amagi.tv/ts-us-e2-n1/playlis
 https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-67c247c345ae99120c071586/?X-Plex-Token=vxsRN_3wD2ziKQvBQ5Vk
 #EXTINF:-1 group-title="欧美体育",GFN Football TV
 https://amg24244-amg24244c1-amgplt0029.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg24244-amg24244c1-amgplt0029/playlist.m3u8?coppa=0&network_name=Global+Fan+Network
+#EXTINF:-1 group-title="欧美体育",DNVR Sports
+https://jmp2.uk/stvp-US3300007XN
 #EXTINF:-1 group-title="欧美娱乐少儿音乐",Nicktoons
 https://jmp2.uk/plu-654ca7f92c1d3300086b608c.m3u8
 #EXTINF:-1 group-title="欧美娱乐少儿音乐",Nicktoons
@@ -10877,3 +10891,23 @@ https://jmp2.uk/stvp-USBC600020KB
 https://jmp2.uk/stvp-USBD300018E4
 #EXTINF:-1 group-title="欧美娱乐少儿音乐",ABC7 New York
 https://jmp2.uk/stvp-USBD300017KE
+#EXTINF:-1 group-title="欧美娱乐少儿音乐",FOX 8 WVUE New Orleans
+https://jmp2.uk/stvp-USBC500005PQ
+#EXTINF:-1 group-title="欧美娱乐少儿音乐",CBS8
+https://jmp2.uk/stvp-US1700009YI
+#EXTINF:-1 group-title="欧美娱乐少儿音乐",FOX 13 Salt Lake
+https://jmp2.uk/stvp-USBC600014FT
+#EXTINF:-1 group-title="欧美娱乐少儿音乐",FOX23 Tulsa
+https://jmp2.uk/stvp-USBD2700007BL
+#EXTINF:-1 group-title="欧美娱乐少儿音乐",FOX61
+https://jmp2.uk/stvp-US1700011Z3
+#EXTINF:-1 group-title="欧美娱乐少儿音乐",FOX17 West Michigan
+https://jmp2.uk/stvp-US3800002KX
+#EXTINF:-1 group-title="欧美娱乐少儿音乐",FOX13 Memphis
+https://jmp2.uk/stvp-USBD2700006UF
+#EXTINF:-1 group-title="欧美娱乐少儿音乐",Fox43
+https://jmp2.uk/stvp-US1700012IE
+#EXTINF:-1 group-title="欧美娱乐少儿音乐",CBS 6 Richmond WTVR
+https://jmp2.uk/stvp-US380000137
+#EXTINF:-1 group-title="欧美娱乐少儿音乐",KARE 11
+https://jmp2.uk/stvp-USBD4200003KA
