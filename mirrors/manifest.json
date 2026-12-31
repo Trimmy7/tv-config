@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-31T14:06:30Z",
+  "updated_at_utc": "2026-12-31T23:17:59Z",
   "mirrors": [
     {
       "name": "🍚 饭太硬线路",
@@ -9,7 +9,7 @@
       "status": "UPDATED",
       "detail": "Base64 sites~52",
       "bytes": 18375,
-      "updated_at_utc": "2026-12-31T14:06:29Z"
+      "updated_at_utc": "2026-12-31T23:17:59Z"
     },
     {
       "name": "🐱 肥猫线路",
@@ -19,7 +19,7 @@
       "status": "UPDATED",
       "detail": "JSON sites~43",
       "bytes": 19126,
-      "updated_at_utc": "2026-12-31T14:06:28Z"
+      "updated_at_utc": "2026-12-31T23:17:58Z"
     },
     {
       "name": "🐮 王二小放牛娃",
@@ -29,7 +29,7 @@
       "status": "UPDATED",
       "detail": "JSON sites~99",
       "bytes": 34070,
-      "updated_at_utc": "2026-12-31T14:06:30Z"
+      "updated_at_utc": "2026-12-31T23:17:59Z"
     },
     {
       "name": "🐟 摸鱼儿线路",
@@ -39,7 +39,7 @@
       "status": "UPDATED",
       "detail": "JSON sites~100",
       "bytes": 33984,
-      "updated_at_utc": "2026-12-31T14:06:29Z"
+      "updated_at_utc": "2026-12-31T23:17:59Z"
     },
     {
       "name": "🍃 南风线路",
@@ -48,8 +48,8 @@
       "source_url": "https://cdn.jsdelivr.net/gh/yoursmile66/TVBox@main/XC.json",
       "status": "UPDATED",
       "detail": "AES-CBC sites~101",
-      "bytes": 73129,
-      "updated_at_utc": "2026-12-31T14:06:28Z"
+      "bytes": 73161,
+      "updated_at_utc": "2026-12-31T23:17:58Z"
     }
   ]
 }
