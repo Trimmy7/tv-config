@@ -2669,6 +2669,12 @@ https://jmp2.uk/stvp-US600009OG
 https://jmp2.uk/stvp-USBD42000211O
 #EXTINF:-1 group-title="欧美新闻财经",WLOS News Asheville
 https://jmp2.uk/stvp-US6000044L
+#EXTINF:-1 group-title="欧美新闻财经",WOAI News San Antonio
+https://jmp2.uk/stvp-US600003I9
+#EXTINF:-1 group-title="欧美新闻财经",WPEC News West Palm Beach
+https://jmp2.uk/stvp-US600008T7
+#EXTINF:-1 group-title="欧美新闻财经",WPDE News Myrtle Beach
+https://jmp2.uk/stvp-US3200005JP
 #EXTINF:-1 group-title="欧美电影剧集",Mr Bean Live Action
 https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-671a924b79fce6628115432c/?X-Plex-Token=3RjzW1Q1vovKbmNCUELJ
 #EXTINF:-1 group-title="欧美电影剧集",Mr Bean Live Action
@@ -3831,6 +3837,8 @@ https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-69bad1dfc68e
 https://amg00276-aenetwork-amg00276c21-lg-gb-5291.playouts.now.amagi.tv/playlist/amg00276-aetelevisionnetworksfast-lifetimemovies-lggb/playlist.m3u8
 #EXTINF:-1 group-title="欧美电影剧集",FilmRise
 https://live-content.xumo.com/260/content/XM0BMYEUD446HA/25759919/master.m3u8
+#EXTINF:-1 group-title="欧美电影剧集",WN San Francisco
+https://jmp2.uk/stvp-USBB3600008BU
 #EXTINF:-1 group-title="欧美纪录探索",Fox Soul
 https://jmp2.uk/stvp-USBA300032J7
 #EXTINF:-1 group-title="欧美纪录探索",Fox Soul
@@ -5469,6 +5477,8 @@ https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-67c247c345ae
 https://amg24244-amg24244c1-amgplt0029.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg24244-amg24244c1-amgplt0029/playlist.m3u8?coppa=0&network_name=Global+Fan+Network
 #EXTINF:-1 group-title="欧美体育",DNVR Sports
 https://jmp2.uk/stvp-US3300007XN
+#EXTINF:-1 group-title="欧美体育",WPTV West Palm Beach
+https://jmp2.uk/stvp-USBD2500020ST
 #EXTINF:-1 group-title="欧美娱乐少儿音乐",Nicktoons
 https://jmp2.uk/plu-654ca7f92c1d3300086b608c.m3u8
 #EXTINF:-1 group-title="欧美娱乐少儿音乐",Nicktoons
@@ -11111,3 +11121,21 @@ https://jmp2.uk/stvp-USBC1300018NR
 https://jmp2.uk/stvp-USBC1300020A9
 #EXTINF:-1 group-title="欧美娱乐少儿音乐",WN Portland
 https://jmp2.uk/stvp-USBC3200002JJ
+#EXTINF:-1 group-title="欧美娱乐少儿音乐",WN San Diego
+https://jmp2.uk/stvp-USBC32000177I
+#EXTINF:-1 group-title="欧美娱乐少儿音乐",WN Sacramento
+https://jmp2.uk/stvp-USBC21000026A
+#EXTINF:-1 group-title="欧美娱乐少儿音乐",WN Raleigh-Durham
+https://jmp2.uk/stvp-USBC32000155J
+#EXTINF:-1 group-title="欧美娱乐少儿音乐",WNEP
+https://jmp2.uk/stvp-US33000033N
+#EXTINF:-1 group-title="欧美娱乐少儿音乐",WN Seattle
+https://jmp2.uk/stvp-USBC1300017VM
+#EXTINF:-1 group-title="欧美娱乐少儿音乐",WN Salt Lake City
+https://jmp2.uk/stvp-USBC3200018Z2
+#EXTINF:-1 group-title="欧美娱乐少儿音乐",WN Tampa
+https://jmp2.uk/stvp-USBC1300015UH
+#EXTINF:-1 group-title="欧美娱乐少儿音乐",WN Washington DC
+https://jmp2.uk/stvp-USBB4400014OC
+#EXTINF:-1 group-title="欧美娱乐少儿音乐",WN St Louis
+https://jmp2.uk/stvp-USBC3200003AL
