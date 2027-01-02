@@ -1655,6 +1655,8 @@ https://jmp2.uk/stvp-KR480000234
 https://jmp2.uk/stvp-KRBD1400001ED
 #EXTINF:-1 group-title="韩国频道",Christmas Vibes
 https://jmp2.uk/stvp-KR4600013AW
+#EXTINF:-1 group-title="韩国频道",숏폼 드라마
+https://jmp2.uk/stvp-KR3800001FI
 #EXTINF:-1 group-title="欧美新闻财经",Al Jazeera
 https://jmp2.uk/stvp-GB2300005ML
 #EXTINF:-1 group-title="欧美新闻财经",Al Jazeera
@@ -2675,6 +2677,20 @@ https://jmp2.uk/stvp-US600003I9
 https://jmp2.uk/stvp-US600008T7
 #EXTINF:-1 group-title="欧美新闻财经",WPDE News Myrtle Beach
 https://jmp2.uk/stvp-US3200005JP
+#EXTINF:-1 group-title="欧美新闻财经",WXYZ Detroit 7 News
+https://jmp2.uk/stvp-USBC600013ZE
+#EXTINF:-1 group-title="欧美新闻财经",Euronews Portuguese
+https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-6245cd154f27f4e9c76d67e9/?X-Plex-Token=3RjzW1Q1vovKbmNCUELJ
+#EXTINF:-1 group-title="欧美新闻财经",WWBT NBC12 News
+https://jmp2.uk/stvp-USBC3200008L2
+#EXTINF:-1 group-title="欧美新闻财经",WVLT News
+https://jmp2.uk/stvp-USBC320000952
+#EXTINF:-1 group-title="欧美新闻财经",WRAL News+
+https://jmp2.uk/stvp-US300004UN
+#EXTINF:-1 group-title="欧美新闻财经",WXIX FOX19 News
+https://jmp2.uk/stvp-USBC500010IP
+#EXTINF:-1 group-title="欧美新闻财经",NEWSMAX
+https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-6abd4743e1b65dffbc995e44/?X-Plex-Token=3RjzW1Q1vovKbmNCUELJ
 #EXTINF:-1 group-title="欧美电影剧集",Mr Bean Live Action
 https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-671a924b79fce6628115432c/?X-Plex-Token=3RjzW1Q1vovKbmNCUELJ
 #EXTINF:-1 group-title="欧美电影剧集",Mr Bean Live Action
@@ -3839,6 +3855,10 @@ https://amg00276-aenetwork-amg00276c21-lg-gb-5291.playouts.now.amagi.tv/playlist
 https://live-content.xumo.com/260/content/XM0BMYEUD446HA/25759919/master.m3u8
 #EXTINF:-1 group-title="欧美电影剧集",WN San Francisco
 https://jmp2.uk/stvp-USBB3600008BU
+#EXTINF:-1 group-title="欧美电影剧集",FilmRise Made In Canada
+https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-65e9d0ad8fe4ef7053c3c873/?X-Plex-Token=3RjzW1Q1vovKbmNCUELJ
+#EXTINF:-1 group-title="欧美电影剧集",Fresh Movies
+https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-65de8ca640b20047b79df1c9/?X-Plex-Token=3RjzW1Q1vovKbmNCUELJ
 #EXTINF:-1 group-title="欧美纪录探索",Fox Soul
 https://jmp2.uk/stvp-USBA300032J7
 #EXTINF:-1 group-title="欧美纪录探索",Fox Soul
@@ -4729,6 +4749,8 @@ https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-66469eecdad4
 https://epg.provider.plex.tv/library/parts/697140a85d851f5e69414688-66469eecdad45e1759c1c06b/?X-Plex-Token=3RjzW1Q1vovKbmNCUELJ
 #EXTINF:-1 group-title="欧美纪录探索",PBS Science
 https://epg.provider.plex.tv/library/parts/5e20b730f2f8d5003d739db7-66469eecdad45e1759c1c06b/?X-Plex-Token=3RjzW1Q1vovKbmNCUELJ
+#EXTINF:-1 group-title="欧美纪录探索",Real Crime Uncovered
+https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-68893b831b1a8359c63cf6ee/?X-Plex-Token=3RjzW1Q1vovKbmNCUELJ
 #EXTINF:-1 group-title="欧美体育",Red Bull TV ES
 https://886bd3fbc782459f8de7555d32d7e9ce.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-957-WORBLATAMESFAST-WHALETVPLUS/957/whaletvplus/hls/master/playlist.m3u8
 #EXTINF:-1 group-title="欧美体育",Red Bull TV UK
@@ -5479,6 +5501,8 @@ https://amg24244-amg24244c1-amgplt0029.playout.now3.amagi.tv/ts-eu-w1-n2/playlis
 https://jmp2.uk/stvp-US3300007XN
 #EXTINF:-1 group-title="欧美体育",WPTV West Palm Beach
 https://jmp2.uk/stvp-USBD2500020ST
+#EXTINF:-1 group-title="欧美体育",NFL Super Bowl Champions
+https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-6a10994ab05301ef36a6a8e2/?X-Plex-Token=3RjzW1Q1vovKbmNCUELJ
 #EXTINF:-1 group-title="欧美娱乐少儿音乐",Nicktoons
 https://jmp2.uk/plu-654ca7f92c1d3300086b608c.m3u8
 #EXTINF:-1 group-title="欧美娱乐少儿音乐",Nicktoons
@@ -11139,3 +11163,43 @@ https://jmp2.uk/stvp-USBC1300015UH
 https://jmp2.uk/stvp-USBB4400014OC
 #EXTINF:-1 group-title="欧美娱乐少儿音乐",WN St Louis
 https://jmp2.uk/stvp-USBC3200003AL
+#EXTINF:-1 group-title="欧美娱乐少儿音乐",Bon Voyage
+https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-666e10bece73ed6023b55a0d/?X-Plex-Token=3RjzW1Q1vovKbmNCUELJ
+#EXTINF:-1 group-title="欧美娱乐少儿音乐",CINEPRIDE
+https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-62167144ab2095ca85353ad6/?X-Plex-Token=3RjzW1Q1vovKbmNCUELJ
+#EXTINF:-1 group-title="欧美娱乐少儿音乐",WTXL Tallahassee
+https://jmp2.uk/stvp-US200067EO
+#EXTINF:-1 group-title="欧美娱乐少儿音乐",WUSA 9
+https://jmp2.uk/stvp-USBD4200001LI
+#EXTINF:-1 group-title="欧美娱乐少儿音乐",WTVF 5 Nashville
+https://jmp2.uk/stvp-USBC6000110D
+#EXTINF:-1 group-title="欧美娱乐少儿音乐",Factual
+https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-69d6d67b0b8ab7fff4dc678c/?X-Plex-Token=3RjzW1Q1vovKbmNCUELJ
+#EXTINF:-1 group-title="欧美娱乐少儿音乐",Gone Fishing
+https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-68645d7719cc2e163e38d163/?X-Plex-Token=3RjzW1Q1vovKbmNCUELJ
+#EXTINF:-1 group-title="欧美娱乐少儿音乐",Hearties Christmas
+https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-657dd21dc7a367074887310a/?X-Plex-Token=3RjzW1Q1vovKbmNCUELJ
+#EXTINF:-1 group-title="欧美娱乐少儿音乐",Everyday
+https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-69d57e725a891b1ff36c0c5e/?X-Plex-Token=3RjzW1Q1vovKbmNCUELJ
+#EXTINF:-1 group-title="欧美娱乐少儿音乐",Life+Style
+https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-666e1bc2d91d13cb4c8cbb6f/?X-Plex-Token=3RjzW1Q1vovKbmNCUELJ
+#EXTINF:-1 group-title="欧美娱乐少儿音乐",Galxy TV
+https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-621672e42c2627c068e73ad8/?X-Plex-Token=3RjzW1Q1vovKbmNCUELJ
+#EXTINF:-1 group-title="欧美娱乐少儿音乐",Life Down Under
+https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-67c2496d45ae99120c071588/?X-Plex-Token=3RjzW1Q1vovKbmNCUELJ
+#EXTINF:-1 group-title="欧美娱乐少儿音乐",Super Channel Uncovered
+https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-657dee4038169fe9de6571b8/?X-Plex-Token=3RjzW1Q1vovKbmNCUELJ
+#EXTINF:-1 group-title="欧美娱乐少儿音乐",Powder TV
+https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-62280162c9f485cc7afe8c46/?X-Plex-Token=3RjzW1Q1vovKbmNCUELJ
+#EXTINF:-1 group-title="欧美娱乐少儿音乐",Q With Tom Power
+https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-6aa776a1fc710687a8b4db41/?X-Plex-Token=3RjzW1Q1vovKbmNCUELJ
+#EXTINF:-1 group-title="欧美娱乐少儿音乐",Survivorman on Plex
+https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-65e89d8b982674772f6f1a55/?X-Plex-Token=3RjzW1Q1vovKbmNCUELJ
+#EXTINF:-1 group-title="欧美娱乐少儿音乐",Un Si Grand Soleil
+https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-67f99397bf750bd4ca333ddb/?X-Plex-Token=3RjzW1Q1vovKbmNCUELJ
+#EXTINF:-1 group-title="欧美娱乐少儿音乐",Mega Machines
+https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-6ad29fe25374a1e72d134649/?X-Plex-Token=3RjzW1Q1vovKbmNCUELJ
+#EXTINF:-1 group-title="欧美娱乐少儿音乐",Xtreme Caution
+https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-666e16f9d91d13cb4c8cbb69/?X-Plex-Token=3RjzW1Q1vovKbmNCUELJ
+#EXTINF:-1 group-title="欧美娱乐少儿音乐",Ça c’est drôle
+https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-668d3ca7164d5df264c08d2b/?X-Plex-Token=3RjzW1Q1vovKbmNCUELJ

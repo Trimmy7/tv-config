@@ -833,6 +833,7 @@ TV조선 생존왕,https://jmp2.uk/stvp-KRBD2700001QR
 할명수,https://jmp2.uk/stvp-KR480000234
 연합뉴스TV,https://jmp2.uk/stvp-KRBD1400001ED
 Christmas Vibes,https://jmp2.uk/stvp-KR4600013AW
+숏폼 드라마,https://jmp2.uk/stvp-KR3800001FI
 欧美新闻财经,#genre#
 Al Jazeera,https://jmp2.uk/stvp-GB2300005ML
 Al Jazeera,https://live-hls-apps-aja-fa.getaj.net/AJA/01.m3u8
@@ -1344,6 +1345,13 @@ WLOS News Asheville,https://jmp2.uk/stvp-US6000044L
 WOAI News San Antonio,https://jmp2.uk/stvp-US600003I9
 WPEC News West Palm Beach,https://jmp2.uk/stvp-US600008T7
 WPDE News Myrtle Beach,https://jmp2.uk/stvp-US3200005JP
+WXYZ Detroit 7 News,https://jmp2.uk/stvp-USBC600013ZE
+Euronews Portuguese,https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-6245cd154f27f4e9c76d67e9/?X-Plex-Token=3RjzW1Q1vovKbmNCUELJ
+WWBT NBC12 News,https://jmp2.uk/stvp-USBC3200008L2
+WVLT News,https://jmp2.uk/stvp-USBC320000952
+WRAL News+,https://jmp2.uk/stvp-US300004UN
+WXIX FOX19 News,https://jmp2.uk/stvp-USBC500010IP
+NEWSMAX,https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-6abd4743e1b65dffbc995e44/?X-Plex-Token=3RjzW1Q1vovKbmNCUELJ
 欧美电影剧集,#genre#
 Mr Bean Live Action,https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-671a924b79fce6628115432c/?X-Plex-Token=3RjzW1Q1vovKbmNCUELJ
 Mr Bean Live Action,https://s11host2.localnow.api.cms.amdvids.com/v1/master/c189661feba961c19bc5fb60b57879ee9b84548a/config13/master.m3u8?ads.cdnhost=s11host2.localnow.api.cms.amdvids.com&ads.playbackid=CB5CDBE8-57CC-42D0-BED6-E5979B26EE80&ads.n1=rule_id&ads.v1=3DD25AFA-F895-4BAA-9D6D-089AAD5E7187-1781621125&ads.n3=qp_content_id&ads.v3=CB5CDBE8-57CC-42D0-BED6-E5979B26EE80&ads.n4=content_name&ads.v4=Mr.%20Bean%20Live%20Action&ads.n21=channel_rating&ads.v21=TV-PG&ads.n22=us_privacy&ads.v22=1NYY&ads.n23=gpp&ads.v23=&ads.n24=content_custom_3_param&ads.v24=channel&ads.n25=channel_title&ads.v25=Mr.%20Bean%20Live%20Action&ads.n26=ip&ads.v26=187.14.239.54&ads.n27=app_name&ads.v27=&ads.n28=channel_company_id&ads.v28=AMDP500504&ads.n29=content_livestream&ads.v29=1&ads.n30=channel_name&ads.v30=Mr.%20Bean%20Live%20Action&ads.n31=w&ads.v31=1920&ads.n32=app_bundle&ads.v32=&ads.n33=channel_language&ads.v33=en&ads.n34=content_type&ads.v34=channel&ads.n35=channel_ext_id&ads.v35=&ads.n36=channel_genre&ads.v36=Comedy&ads.n37=ua&ads.v37=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F122.0.0.0%20Safari%2F537.36&ads.n38=h&ads.v38=1080&ads.n39=content_producer_name&ads.v39=Banijay%20Rights%20LTD&ads.n40=cust_devicename&ads.v40=desktop_web&ads.n41=pos&ads.v41=midroll&ads.n42=url&ads.v42=https%25253A%25252F%25252Flocalnow.com%25252Fchannels%25252Fcbs-news-chicago-hyperlocal&ads.n43=ifa_type&ads.v43=&ads.n44=content_custom_2_param&ads.v44=AMDB013679&ads.n45=content_provider&ads.v45=mr-bean-live-action&ads.n46=channel_corp&ads.v46=Banijay%20Rights%20LTD&ads.n47=device_make&ads.v47=&ads.n48=app_store_url&ads.v48=&ads.n49=device_type&ads.v49=&ads.n50=did&ads.v50=&ads.n51=content_custom_1_param&ads.v51=CB5CDBE8-57CC-42D0-BED6-E5979B26EE80&ads.n52=device_model&ads.v52=&ads.n53=app_version&ads.v53=0.0.0&ads.n54=channel_brand_id&ads.v54=AMDB013679&ads.n55=channel_id&ads.v55=CB5CDBE8-57CC-42D0-BED6-E5979B26EE80&ads.n56=network_name&ads.v56=mr-bean-live-action&ads.n57=dnt&ads.v57=&ads.n58=gpp_sid&ads.v58=
@@ -1927,6 +1935,8 @@ Christmas Movies by Lifetime,https://epg.provider.plex.tv/library/parts/64305451
 Christmas Movies by Lifetime,https://amg00276-aenetwork-amg00276c21-lg-gb-5291.playouts.now.amagi.tv/playlist/amg00276-aetelevisionnetworksfast-lifetimemovies-lggb/playlist.m3u8
 FilmRise,https://live-content.xumo.com/260/content/XM0BMYEUD446HA/25759919/master.m3u8
 WN San Francisco,https://jmp2.uk/stvp-USBB3600008BU
+FilmRise Made In Canada,https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-65e9d0ad8fe4ef7053c3c873/?X-Plex-Token=3RjzW1Q1vovKbmNCUELJ
+Fresh Movies,https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-65de8ca640b20047b79df1c9/?X-Plex-Token=3RjzW1Q1vovKbmNCUELJ
 欧美纪录探索,#genre#
 Fox Soul,https://jmp2.uk/stvp-USBA300032J7
 Fox Soul,https://s11host2.localnow.api.cms.amdvids.com/v1/master/c189661feba961c19bc5fb60b57879ee9b84548a/config13/playlist.m3u8?ads.cdnhost=s11host2.localnow.api.cms.amdvids.com&ads.playbackid=4B4E8CD0-637B-4CC8-A407-59A26CC06775&ads.n1=rule_id&ads.v1=CA34390D-452C-4830-B084-998E2DB1A079-1755113457&ads.n3=qp_content_id&ads.v3=4B4E8CD0-637B-4CC8-A407-59A26CC06775&ads.n4=content_name&ads.v4=FOX%20Soul&ads.n21=content_custom_2_param&ads.v21=AMDB013652&ads.n22=dnt&ads.v22=&ads.n23=ifa_type&ads.v23=&ads.n24=content_livestream&ads.v24=1&ads.n25=app_name&ads.v25=&ads.n26=channel_ext_id&ads.v26=&ads.n27=gpp&ads.v27=&ads.n28=app_version&ads.v28=0.0.0&ads.n29=content_custom_1_param&ads.v29=4B4E8CD0-637B-4CC8-A407-59A26CC06775&ads.n30=h&ads.v30=1080&ads.n31=content_provider&ads.v31=fox-soul&ads.n32=channel_genre&ads.v32=Entertainment&ads.n33=url&ads.v33=https%25253A%25252F%25252Flocalnow.com%25252Fchannels%25252Fcbs-news-chicago-hyperlocal&ads.n34=channel_title&ads.v34=FOX%20Soul&ads.n35=network_name&ads.v35=fox-soul&ads.n36=us_privacy&ads.v36=1YNY&ads.n37=w&ads.v37=1920&ads.n38=channel_name&ads.v38=FOX%20Soul&ads.n39=content_producer_name&ads.v39=Fox%20News%20Network&ads.n40=content_type&ads.v40=channel&ads.n41=content_custom_3_param&ads.v41=channel&ads.n42=channel_company_id&ads.v42=AMDP500565&ads.n43=device_make&ads.v43=&ads.n44=channel_rating&ads.v44=TV-PG&ads.n45=channel_corp&ads.v45=Fox%20News%20Network&ads.n46=ip&ads.v46=187.14.239.54&ads.n47=app_store_url&ads.v47=&ads.n48=channel_id&ads.v48=4B4E8CD0-637B-4CC8-A407-59A26CC06775&ads.n49=pos&ads.v49=midroll&ads.n50=ua&ads.v50=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F122.0.0.0%20Safari%2F537.36&ads.n51=device_model&ads.v51=&ads.n52=channel_brand_id&ads.v52=AMDB013652&ads.n53=cust_devicename&ads.v53=desktop_web&ads.n54=app_bundle&ads.v54=&ads.n55=did&ads.v55=&ads.n56=channel_language&ads.v56=en&ads.n57=device_type&ads.v57=&ads.n58=gpp_sid&ads.v58=
@@ -2373,6 +2383,7 @@ Archivos Forenses,https://jmp2.uk/rok-f668a99498363fe999f54cb097ae4163.m3u8
 PBS Science,https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-66469eecdad45e1759c1c06b/?X-Plex-Token=3RjzW1Q1vovKbmNCUELJ
 PBS Science,https://epg.provider.plex.tv/library/parts/697140a85d851f5e69414688-66469eecdad45e1759c1c06b/?X-Plex-Token=3RjzW1Q1vovKbmNCUELJ
 PBS Science,https://epg.provider.plex.tv/library/parts/5e20b730f2f8d5003d739db7-66469eecdad45e1759c1c06b/?X-Plex-Token=3RjzW1Q1vovKbmNCUELJ
+Real Crime Uncovered,https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-68893b831b1a8359c63cf6ee/?X-Plex-Token=3RjzW1Q1vovKbmNCUELJ
 欧美体育,#genre#
 Red Bull TV ES,https://886bd3fbc782459f8de7555d32d7e9ce.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-957-WORBLATAMESFAST-WHALETVPLUS/957/whaletvplus/hls/master/playlist.m3u8
 Red Bull TV UK,https://1a3566cb46914c5499fbc86fbc4ac87e.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-932-WORBUKENFAST-WHALETVPLUS/932/whaletvplus/hls/master/playlist.m3u8
@@ -2749,6 +2760,7 @@ GFN Football TV,https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c
 GFN Football TV,https://amg24244-amg24244c1-amgplt0029.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg24244-amg24244c1-amgplt0029/playlist.m3u8?coppa=0&network_name=Global+Fan+Network
 DNVR Sports,https://jmp2.uk/stvp-US3300007XN
 WPTV West Palm Beach,https://jmp2.uk/stvp-USBD2500020ST
+NFL Super Bowl Champions,https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-6a10994ab05301ef36a6a8e2/?X-Plex-Token=3RjzW1Q1vovKbmNCUELJ
 欧美娱乐少儿音乐,#genre#
 Nicktoons,https://jmp2.uk/plu-654ca7f92c1d3300086b608c.m3u8
 Nicktoons,http://41.205.93.154/NICKTOONS/index.m3u8
@@ -5580,3 +5592,23 @@ WN Salt Lake City,https://jmp2.uk/stvp-USBC3200018Z2
 WN Tampa,https://jmp2.uk/stvp-USBC1300015UH
 WN Washington DC,https://jmp2.uk/stvp-USBB4400014OC
 WN St Louis,https://jmp2.uk/stvp-USBC3200003AL
+Bon Voyage,https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-666e10bece73ed6023b55a0d/?X-Plex-Token=3RjzW1Q1vovKbmNCUELJ
+CINEPRIDE,https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-62167144ab2095ca85353ad6/?X-Plex-Token=3RjzW1Q1vovKbmNCUELJ
+WTXL Tallahassee,https://jmp2.uk/stvp-US200067EO
+WUSA 9,https://jmp2.uk/stvp-USBD4200001LI
+WTVF 5 Nashville,https://jmp2.uk/stvp-USBC6000110D
+Factual,https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-69d6d67b0b8ab7fff4dc678c/?X-Plex-Token=3RjzW1Q1vovKbmNCUELJ
+Gone Fishing,https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-68645d7719cc2e163e38d163/?X-Plex-Token=3RjzW1Q1vovKbmNCUELJ
+Hearties Christmas,https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-657dd21dc7a367074887310a/?X-Plex-Token=3RjzW1Q1vovKbmNCUELJ
+Everyday,https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-69d57e725a891b1ff36c0c5e/?X-Plex-Token=3RjzW1Q1vovKbmNCUELJ
+Life+Style,https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-666e1bc2d91d13cb4c8cbb6f/?X-Plex-Token=3RjzW1Q1vovKbmNCUELJ
+Galxy TV,https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-621672e42c2627c068e73ad8/?X-Plex-Token=3RjzW1Q1vovKbmNCUELJ
+Life Down Under,https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-67c2496d45ae99120c071588/?X-Plex-Token=3RjzW1Q1vovKbmNCUELJ
+Super Channel Uncovered,https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-657dee4038169fe9de6571b8/?X-Plex-Token=3RjzW1Q1vovKbmNCUELJ
+Powder TV,https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-62280162c9f485cc7afe8c46/?X-Plex-Token=3RjzW1Q1vovKbmNCUELJ
+Q With Tom Power,https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-6aa776a1fc710687a8b4db41/?X-Plex-Token=3RjzW1Q1vovKbmNCUELJ
+Survivorman on Plex,https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-65e89d8b982674772f6f1a55/?X-Plex-Token=3RjzW1Q1vovKbmNCUELJ
+Un Si Grand Soleil,https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-67f99397bf750bd4ca333ddb/?X-Plex-Token=3RjzW1Q1vovKbmNCUELJ
+Mega Machines,https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-6ad29fe25374a1e72d134649/?X-Plex-Token=3RjzW1Q1vovKbmNCUELJ
+Xtreme Caution,https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-666e16f9d91d13cb4c8cbb69/?X-Plex-Token=3RjzW1Q1vovKbmNCUELJ
+Ça c’est drôle,https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-668d3ca7164d5df264c08d2b/?X-Plex-Token=3RjzW1Q1vovKbmNCUELJ
